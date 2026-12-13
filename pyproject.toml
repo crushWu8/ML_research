@@ -1,7 +1,20 @@
 [project]
 name = "ml-research"
-version = "0.1.0"
-description = "Add your description here"
+version = "0.2.0"
+description = "Teaching material: PCA, Kernel PCA and LDA (Eigenfaces / Fisherfaces) for face recognition"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "pillow",
+    "scikit-learn",   # Part 1 only: toy data, splits, K-Means, metrics
+    "pandas",         # Part 1 only: interactive Altair chart
+    "altair",         # Part 1 only: interactive Altair chart
+    "ipykernel",
+]
+
+[project.optional-dependencies]
+# Only needed to regenerate Datasets/faceboxes_*.csv with tools/detect_faces.py
+tools = ["opencv-python-headless<4.11"]

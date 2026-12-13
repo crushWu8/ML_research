@@ -1,40 +1,56 @@
-# PCA vs Kernel PCA
+# PCA, Kernel PCA and LDA — linear algebra for face recognition
 
-A study of Principal Component Analysis (PCA) versus Kernel PCA (KPCA, Gaussian kernel) for dimensionality reduction, evaluated on both synthetic data and face recognition tasks. KPCA is implemented from scratch (kernel matrix construction, centering, eigendecomposition, out-of-sample projection) and compared with PCA under identical experimental protocols.
+Teaching material for a lesson on matrices / linear algebra in machine learning. It explains what PCA and Kernel PCA are, how they differ, where each helps, and then applies them — together with LDA (Fisherfaces) — to face recognition. Every method is implemented from scratch with NumPy (eigendecompositions, kernel centring, generalised eigenproblems).
 
-## Core files
+## Files
 
-| File | Description |
+| File | What it is |
 |---|---|
-| [pca_kpca.ipynb](pca_kpca.ipynb) | PCA vs KPCA on synthetic 2-D data (concentric circles, etc.): visualization of nonlinear projections and 1-NN accuracy vs number of components |
-| [pca_kpca_face_recognition.ipynb](pca_kpca_face_recognition.ipynb) | PCA vs KPCA face recognition on Yale Faces and Extended Yale B: accuracy vs number of components, effect of training size, validation-based model selection |
-| [KPCA_Report.md](KPCA_Report.md) | Full write-up: method derivation, experimental setup, results and analysis (figures in [figures/](figures/)) |
-
-`archive/` contains earlier working drafts (PCA / LDA / Fisherfaces experiments) and an old report, kept for reference.
+| [01_pca_vs_kpca_synthetic.ipynb](01_pca_vs_kpca_synthetic.ipynb) | Part 1. PCA as an eigenvalue problem, the Gram-matrix and kernel tricks, PCA vs KPCA on linear / rings / moons / XOR data, 1-NN classification and K-Means clustering. Runs in under a minute, no datasets needed. |
+| [02_face_recognition.ipynb](02_face_recognition.ipynb) | Part 2. A data check (background leakage), Eigenfaces, kernel Eigenfaces and Fisherfaces on Yale Faces and Extended Yale B, with every hyper-parameter chosen on a validation split. Runs in a few minutes. |
+| [REPORT.md](REPORT.md) | Full write-up of both parts, including what changed from the earlier version and why. |
+| [blog/](blog/) | The same story as a four-part blog series (PCA → KPCA → faces → LDA). |
+| [tools/detect_faces.py](tools/detect_faces.py) | Regenerates the face boxes in `Datasets/faceboxes_*.csv` (needs OpenCV; the notebooks do not). |
+| [figures/](figures/) | Figures written by the notebooks and used by the report and blog. |
 
 ## Datasets
 
-The face notebooks read from `Datasets/` using relative paths — keep the directory layout as-is:
+The notebooks read from `Datasets/` with relative paths; keep the layout:
 
 ```
 Datasets/
-├── att_faces/        # ATT (ORL) faces, 40 subjects x 10 images, 112x92
-├── yalefaces/        # Yale Faces, 15 subjects, ~11 images each
-└── yaleB_extended/   # Extended Yale B (cropped), ~38 subjects, varying illumination
+├── yalefaces/                 # Yale Faces: 15 subjects x 11 images (GIF, 320x243)
+├── yaleB_extended/            # Extended Yale B, full frames: 28 subjects x 9 poses x 64 lights (PGM, 192x168)
+├── faceboxes_yalefaces.csv    # one face box per Yale image
+├── faceboxes_yaleB.csv        # one face box per Extended Yale B subject (frontal pose)
+└── att_faces/                 # AT&T / ORL faces — not used by the notebooks
 ```
 
-## Requirements
+Two things to know about this copy of Extended Yale B:
 
-Python 3.12 (see `.python-version` / `pyproject.toml`). Dependencies:
+* It holds **full frames**, not the usual cropped faces. The background differs per subject and identifies the person almost perfectly on its own, so Part 2 crops every image to the face first (see the data check in the notebook).
+* `yaleB16` numbers its poses P01–P09 instead of P00–P08; its P01 is the frontal pose. The loader handles this.
 
+## Setup and run
+
+Python ≥ 3.12.
+
+```bash
+python -m venv .venv
 ```
-pip install numpy scipy pandas matplotlib pillow opencv-python altair scikit-learn
+
+```bash
+.venv/bin/pip install numpy scipy matplotlib pillow scikit-learn pandas altair ipykernel
 ```
 
-## How to run
+Open the notebooks in Jupyter or VS Code and run all cells top to bottom, Part 1 first. To execute them headless:
 
-1. Place the datasets under `Datasets/` as shown above.
-2. Open either notebook in Jupyter / VS Code and run all cells top to bottom:
-   - `pca_kpca.ipynb` needs no datasets (synthetic data only).
-   - `pca_kpca_face_recognition.ipynb` requires `Datasets/yalefaces/` and `Datasets/yaleB_extended/`.
-3. Read `KPCA_Report.md` for the consolidated results and analysis.
+```bash
+.venv/bin/pip install nbconvert && .venv/bin/jupyter nbconvert --to notebook --execute --inplace 01_pca_vs_kpca_synthetic.ipynb 02_face_recognition.ipynb
+```
+
+To regenerate the face boxes (optional):
+
+```bash
+.venv/bin/pip install "opencv-python-headless<4.11" && .venv/bin/python tools/detect_faces.py
+```
