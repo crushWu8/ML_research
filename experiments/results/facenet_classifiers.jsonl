@@ -1,0 +1,300 @@
+{"dataset": "yale", "n_train": 5, "seed": 0, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 0, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 0, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 0, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 0, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 1, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 1, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 1, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 1, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 1, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 2, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 2, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 2, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 2, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 2, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 3, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 3, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 3, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 3, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 3, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 4, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 4, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 4, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 4, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 4, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 5, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 5, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 5, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 5, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 5, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 6, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 6, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 6, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 6, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 6, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 7, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 7, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 7, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 7, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 7, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 8, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 8, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 8, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 8, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 8, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 9, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 9, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 9, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 9, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 9, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 10, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 10, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 10, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 10, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 10, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 11, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 11, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 11, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 11, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 11, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 12, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 12, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 12, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 12, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 12, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 13, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 13, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 13, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 13, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 13, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 14, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 14, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 14, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 14, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 14, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 15, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 15, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 15, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 15, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 15, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 16, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 16, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 16, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 16, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 16, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 17, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 17, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 17, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 17, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 17, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 18, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 18, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 18, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 18, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 18, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 19, "method": "FaceNet", "classifier": "nn", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 19, "method": "FaceNet", "classifier": "wcos", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 19, "method": "FaceNet", "classifier": "ncm", "val": 100.0, "test": 100.0, "hp": {}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 19, "method": "FaceNet", "classifier": "svm", "val": 100.0, "test": 100.0, "hp": {"scale": "global", "C": 0.1}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 19, "method": "FaceNet", "classifier": "src", "val": 100.0, "test": 100.0, "hp": {"alpha": 0.001}, "n_test": 45}
+{"dataset": "yaleB", "n_train": 5, "seed": 0, "method": "FaceNet", "classifier": "nn", "val": 78.92857142857143, "test": 79.1545189504373, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 0, "method": "FaceNet", "classifier": "wcos", "val": 81.07142857142857, "test": 80.10204081632652, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 0, "method": "FaceNet", "classifier": "ncm", "val": 79.64285714285714, "test": 79.3731778425656, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 0, "method": "FaceNet", "classifier": "svm", "val": 83.21428571428572, "test": 80.83090379008746, "hp": {"scale": "global", "C": 1}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 0, "method": "FaceNet", "classifier": "src", "val": 81.07142857142857, "test": 80.97667638483965, "hp": {"alpha": 0.05}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 1, "method": "FaceNet", "classifier": "nn", "val": 82.14285714285714, "test": 79.08163265306123, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 1, "method": "FaceNet", "classifier": "wcos", "val": 82.5, "test": 80.17492711370262, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 1, "method": "FaceNet", "classifier": "ncm", "val": 83.57142857142857, "test": 79.95626822157435, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 1, "method": "FaceNet", "classifier": "svm", "val": 83.92857142857143, "test": 81.63265306122449, "hp": {"scale": "global", "C": 1}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 1, "method": "FaceNet", "classifier": "src", "val": 82.5, "test": 80.90379008746356, "hp": {"alpha": 0.001}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 2, "method": "FaceNet", "classifier": "nn", "val": 76.42857142857142, "test": 80.02915451895043, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 2, "method": "FaceNet", "classifier": "wcos", "val": 78.92857142857143, "test": 80.90379008746356, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 2, "method": "FaceNet", "classifier": "ncm", "val": 77.85714285714286, "test": 80.83090379008746, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 2, "method": "FaceNet", "classifier": "svm", "val": 82.14285714285714, "test": 82.36151603498543, "hp": {"scale": "global", "C": 1}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 2, "method": "FaceNet", "classifier": "src", "val": 78.57142857142857, "test": 81.12244897959184, "hp": {"alpha": 0.05}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 3, "method": "FaceNet", "classifier": "nn", "val": 79.64285714285714, "test": 80.17492711370262, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 3, "method": "FaceNet", "classifier": "wcos", "val": 81.07142857142857, "test": 81.04956268221575, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 3, "method": "FaceNet", "classifier": "ncm", "val": 78.92857142857143, "test": 79.81049562682216, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 3, "method": "FaceNet", "classifier": "svm", "val": 81.78571428571428, "test": 82.28862973760933, "hp": {"scale": "global", "C": 1}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 3, "method": "FaceNet", "classifier": "src", "val": 81.42857142857143, "test": 82.06997084548105, "hp": {"alpha": 0.05}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 4, "method": "FaceNet", "classifier": "nn", "val": 81.42857142857143, "test": 80.90379008746356, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 4, "method": "FaceNet", "classifier": "wcos", "val": 82.14285714285714, "test": 81.4868804664723, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 4, "method": "FaceNet", "classifier": "ncm", "val": 81.07142857142857, "test": 82.14285714285714, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 4, "method": "FaceNet", "classifier": "svm", "val": 84.64285714285714, "test": 83.6734693877551, "hp": {"scale": "global", "C": 1}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 4, "method": "FaceNet", "classifier": "src", "val": 83.57142857142857, "test": 82.36151603498543, "hp": {"alpha": 0.05}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 5, "method": "FaceNet", "classifier": "nn", "val": 79.64285714285714, "test": 81.77842565597668, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 5, "method": "FaceNet", "classifier": "wcos", "val": 80.0, "test": 82.5801749271137, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 5, "method": "FaceNet", "classifier": "ncm", "val": 77.85714285714286, "test": 80.90379008746356, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 5, "method": "FaceNet", "classifier": "svm", "val": 82.5, "test": 83.74635568513119, "hp": {"scale": "global", "C": 10}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 5, "method": "FaceNet", "classifier": "src", "val": 80.35714285714286, "test": 82.5072886297376, "hp": {"alpha": 0.001}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 6, "method": "FaceNet", "classifier": "nn", "val": 82.5, "test": 79.81049562682216, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 6, "method": "FaceNet", "classifier": "wcos", "val": 85.0, "test": 80.61224489795919, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 6, "method": "FaceNet", "classifier": "ncm", "val": 82.85714285714286, "test": 80.39358600583091, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 6, "method": "FaceNet", "classifier": "svm", "val": 86.78571428571429, "test": 82.21574344023324, "hp": {"scale": "global", "C": 1}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 6, "method": "FaceNet", "classifier": "src", "val": 86.42857142857143, "test": 80.97667638483965, "hp": {"alpha": 0.05}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 7, "method": "FaceNet", "classifier": "nn", "val": 83.57142857142857, "test": 80.32069970845481, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 7, "method": "FaceNet", "classifier": "wcos", "val": 83.92857142857143, "test": 81.34110787172013, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 7, "method": "FaceNet", "classifier": "ncm", "val": 82.85714285714286, "test": 80.83090379008746, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 7, "method": "FaceNet", "classifier": "svm", "val": 86.42857142857143, "test": 82.14285714285714, "hp": {"scale": "global", "C": 1}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 7, "method": "FaceNet", "classifier": "src", "val": 85.0, "test": 80.68513119533527, "hp": {"alpha": 0.01}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 8, "method": "FaceNet", "classifier": "nn", "val": 78.21428571428571, "test": 82.21574344023324, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 8, "method": "FaceNet", "classifier": "wcos", "val": 79.64285714285714, "test": 82.94460641399417, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 8, "method": "FaceNet", "classifier": "ncm", "val": 77.14285714285715, "test": 81.4868804664723, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 8, "method": "FaceNet", "classifier": "svm", "val": 81.78571428571428, "test": 85.27696793002916, "hp": {"scale": "global", "C": 1}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 8, "method": "FaceNet", "classifier": "src", "val": 80.0, "test": 83.38192419825073, "hp": {"alpha": 0.05}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 9, "method": "FaceNet", "classifier": "nn", "val": 83.21428571428572, "test": 80.61224489795919, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 9, "method": "FaceNet", "classifier": "wcos", "val": 83.57142857142857, "test": 80.97667638483965, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 9, "method": "FaceNet", "classifier": "ncm", "val": 83.21428571428572, "test": 80.68513119533527, "hp": {}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 9, "method": "FaceNet", "classifier": "svm", "val": 85.0, "test": 82.87172011661808, "hp": {"scale": "global", "C": 1}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 9, "method": "FaceNet", "classifier": "src", "val": 85.0, "test": 81.4868804664723, "hp": {"alpha": 0.05}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 10, "seed": 0, "method": "FaceNet", "classifier": "nn", "val": 82.85714285714286, "test": 83.11688311688312, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 0, "method": "FaceNet", "classifier": "wcos", "val": 83.57142857142857, "test": 83.44155844155844, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 0, "method": "FaceNet", "classifier": "ncm", "val": 81.07142857142857, "test": 82.38636363636364, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 0, "method": "FaceNet", "classifier": "svm", "val": 83.92857142857143, "test": 83.6038961038961, "hp": {"scale": "global", "C": 0.1}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 0, "method": "FaceNet", "classifier": "src", "val": 84.28571428571429, "test": 83.44155844155844, "hp": {"alpha": 0.05}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 1, "method": "FaceNet", "classifier": "nn", "val": 83.57142857142857, "test": 82.62987012987013, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 1, "method": "FaceNet", "classifier": "wcos", "val": 83.92857142857143, "test": 82.87337662337663, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 1, "method": "FaceNet", "classifier": "ncm", "val": 83.92857142857143, "test": 81.81818181818183, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 1, "method": "FaceNet", "classifier": "svm", "val": 86.42857142857143, "test": 84.82142857142857, "hp": {"scale": "global", "C": 1}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 1, "method": "FaceNet", "classifier": "src", "val": 83.92857142857143, "test": 83.44155844155844, "hp": {"alpha": 0.001}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 2, "method": "FaceNet", "classifier": "nn", "val": 81.42857142857143, "test": 82.3051948051948, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 2, "method": "FaceNet", "classifier": "wcos", "val": 82.5, "test": 82.5487012987013, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 2, "method": "FaceNet", "classifier": "ncm", "val": 79.64285714285714, "test": 82.46753246753246, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 2, "method": "FaceNet", "classifier": "svm", "val": 84.28571428571429, "test": 85.22727272727273, "hp": {"scale": "global", "C": 1}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 2, "method": "FaceNet", "classifier": "src", "val": 83.92857142857143, "test": 83.52272727272727, "hp": {"alpha": 0.05}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 3, "method": "FaceNet", "classifier": "nn", "val": 77.85714285714286, "test": 83.76623376623377, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 3, "method": "FaceNet", "classifier": "wcos", "val": 78.57142857142857, "test": 83.6038961038961, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 3, "method": "FaceNet", "classifier": "ncm", "val": 78.21428571428571, "test": 82.46753246753246, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 3, "method": "FaceNet", "classifier": "svm", "val": 80.71428571428572, "test": 84.98376623376623, "hp": {"scale": "global", "C": 1}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 3, "method": "FaceNet", "classifier": "src", "val": 78.92857142857143, "test": 84.6590909090909, "hp": {"alpha": 0.05}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 4, "method": "FaceNet", "classifier": "nn", "val": 86.78571428571429, "test": 83.11688311688312, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 4, "method": "FaceNet", "classifier": "wcos", "val": 87.5, "test": 83.19805194805194, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 4, "method": "FaceNet", "classifier": "ncm", "val": 84.64285714285714, "test": 83.19805194805194, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 4, "method": "FaceNet", "classifier": "svm", "val": 88.21428571428571, "test": 84.17207792207793, "hp": {"scale": "global", "C": 0.1}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 4, "method": "FaceNet", "classifier": "src", "val": 88.57142857142857, "test": 84.3344155844156, "hp": {"alpha": 0.05}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 5, "method": "FaceNet", "classifier": "nn", "val": 81.78571428571428, "test": 83.6038961038961, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 5, "method": "FaceNet", "classifier": "wcos", "val": 82.85714285714286, "test": 84.17207792207793, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 5, "method": "FaceNet", "classifier": "ncm", "val": 82.85714285714286, "test": 82.06168831168831, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 5, "method": "FaceNet", "classifier": "svm", "val": 85.71428571428571, "test": 85.22727272727273, "hp": {"scale": "global", "C": 1}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 5, "method": "FaceNet", "classifier": "src", "val": 83.57142857142857, "test": 84.57792207792207, "hp": {"alpha": 0.001}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 6, "method": "FaceNet", "classifier": "nn", "val": 86.78571428571429, "test": 82.5487012987013, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 6, "method": "FaceNet", "classifier": "wcos", "val": 87.5, "test": 83.03571428571429, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 6, "method": "FaceNet", "classifier": "ncm", "val": 84.28571428571429, "test": 81.98051948051948, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 6, "method": "FaceNet", "classifier": "svm", "val": 87.5, "test": 84.57792207792207, "hp": {"scale": "global", "C": 1}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 6, "method": "FaceNet", "classifier": "src", "val": 87.85714285714286, "test": 82.87337662337663, "hp": {"alpha": 0.05}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 7, "method": "FaceNet", "classifier": "nn", "val": 86.07142857142858, "test": 82.14285714285714, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 7, "method": "FaceNet", "classifier": "wcos", "val": 85.71428571428571, "test": 82.46753246753246, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 7, "method": "FaceNet", "classifier": "ncm", "val": 82.14285714285714, "test": 82.62987012987013, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 7, "method": "FaceNet", "classifier": "svm", "val": 87.5, "test": 83.3603896103896, "hp": {"scale": "global", "C": 10}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 7, "method": "FaceNet", "classifier": "src", "val": 86.42857142857143, "test": 83.68506493506493, "hp": {"alpha": 0.001}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 8, "method": "FaceNet", "classifier": "nn", "val": 80.35714285714286, "test": 84.0909090909091, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 8, "method": "FaceNet", "classifier": "wcos", "val": 80.71428571428572, "test": 84.6590909090909, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 8, "method": "FaceNet", "classifier": "ncm", "val": 82.5, "test": 84.25324675324676, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 8, "method": "FaceNet", "classifier": "svm", "val": 84.28571428571429, "test": 86.36363636363636, "hp": {"scale": "global", "C": 0.1}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 8, "method": "FaceNet", "classifier": "src", "val": 82.85714285714286, "test": 85.1461038961039, "hp": {"alpha": 0.05}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 9, "method": "FaceNet", "classifier": "nn", "val": 85.0, "test": 82.79220779220779, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 9, "method": "FaceNet", "classifier": "wcos", "val": 85.0, "test": 83.11688311688312, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 9, "method": "FaceNet", "classifier": "ncm", "val": 84.28571428571429, "test": 82.95454545454545, "hp": {}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 9, "method": "FaceNet", "classifier": "svm", "val": 87.14285714285714, "test": 84.90259740259741, "hp": {"scale": "global", "C": 0.1}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 9, "method": "FaceNet", "classifier": "src", "val": 86.07142857142858, "test": 83.27922077922078, "hp": {"alpha": 0.05}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 20, "seed": 0, "method": "FaceNet", "classifier": "nn", "val": 83.21428571428572, "test": 86.1344537815126, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 0, "method": "FaceNet", "classifier": "wcos", "val": 83.21428571428572, "test": 86.97478991596638, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 0, "method": "FaceNet", "classifier": "ncm", "val": 79.64285714285714, "test": 84.34873949579831, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 0, "method": "FaceNet", "classifier": "svm", "val": 83.57142857142857, "test": 87.39495798319328, "hp": {"scale": "global", "C": 1}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 0, "method": "FaceNet", "classifier": "src", "val": 84.28571428571429, "test": 87.92016806722688, "hp": {"alpha": 0.001}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 1, "method": "FaceNet", "classifier": "nn", "val": 87.5, "test": 84.45378151260505, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 1, "method": "FaceNet", "classifier": "wcos", "val": 88.21428571428571, "test": 85.08403361344537, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 1, "method": "FaceNet", "classifier": "ncm", "val": 83.21428571428572, "test": 82.14285714285714, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 1, "method": "FaceNet", "classifier": "svm", "val": 90.0, "test": 86.02941176470588, "hp": {"scale": "global", "C": 1}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 1, "method": "FaceNet", "classifier": "src", "val": 90.0, "test": 85.92436974789915, "hp": {"alpha": 0.001}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 2, "method": "FaceNet", "classifier": "nn", "val": 81.78571428571428, "test": 85.81932773109243, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 2, "method": "FaceNet", "classifier": "wcos", "val": 82.14285714285714, "test": 86.34453781512606, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 2, "method": "FaceNet", "classifier": "ncm", "val": 81.42857142857143, "test": 85.50420168067227, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 2, "method": "FaceNet", "classifier": "svm", "val": 86.78571428571429, "test": 87.18487394957984, "hp": {"scale": "global", "C": 1}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 2, "method": "FaceNet", "classifier": "src", "val": 84.28571428571429, "test": 86.5546218487395, "hp": {"alpha": 0.001}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 3, "method": "FaceNet", "classifier": "nn", "val": 88.21428571428571, "test": 86.1344537815126, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 3, "method": "FaceNet", "classifier": "wcos", "val": 87.14285714285714, "test": 86.34453781512606, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 3, "method": "FaceNet", "classifier": "ncm", "val": 84.28571428571429, "test": 84.34873949579831, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 3, "method": "FaceNet", "classifier": "svm", "val": 89.64285714285715, "test": 87.07983193277312, "hp": {"scale": "global", "C": 1}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 3, "method": "FaceNet", "classifier": "src", "val": 88.21428571428571, "test": 88.13025210084034, "hp": {"alpha": 0.05}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 4, "method": "FaceNet", "classifier": "nn", "val": 87.5, "test": 84.13865546218487, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 4, "method": "FaceNet", "classifier": "wcos", "val": 88.92857142857142, "test": 84.13865546218487, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 4, "method": "FaceNet", "classifier": "ncm", "val": 87.14285714285714, "test": 83.92857142857143, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 4, "method": "FaceNet", "classifier": "svm", "val": 88.21428571428571, "test": 86.1344537815126, "hp": {"scale": "global", "C": 1}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 4, "method": "FaceNet", "classifier": "src", "val": 89.64285714285715, "test": 85.29411764705883, "hp": {"alpha": 0.05}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 5, "method": "FaceNet", "classifier": "nn", "val": 83.57142857142857, "test": 86.86974789915966, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 5, "method": "FaceNet", "classifier": "wcos", "val": 83.92857142857143, "test": 87.07983193277312, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 5, "method": "FaceNet", "classifier": "ncm", "val": 83.57142857142857, "test": 83.40336134453781, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 5, "method": "FaceNet", "classifier": "svm", "val": 88.21428571428571, "test": 87.18487394957984, "hp": {"scale": "global", "C": 1}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 5, "method": "FaceNet", "classifier": "src", "val": 83.57142857142857, "test": 87.07983193277312, "hp": {"alpha": 0.001}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 6, "method": "FaceNet", "classifier": "nn", "val": 83.92857142857143, "test": 85.18907563025209, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 6, "method": "FaceNet", "classifier": "wcos", "val": 84.28571428571429, "test": 85.50420168067227, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 6, "method": "FaceNet", "classifier": "ncm", "val": 84.28571428571429, "test": 82.77310924369748, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 6, "method": "FaceNet", "classifier": "svm", "val": 88.21428571428571, "test": 84.66386554621849, "hp": {"scale": "global", "C": 10}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 6, "method": "FaceNet", "classifier": "src", "val": 87.14285714285714, "test": 84.76890756302521, "hp": {"alpha": 0.001}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 7, "method": "FaceNet", "classifier": "nn", "val": 85.71428571428571, "test": 84.66386554621849, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 7, "method": "FaceNet", "classifier": "wcos", "val": 86.07142857142858, "test": 84.55882352941177, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 7, "method": "FaceNet", "classifier": "ncm", "val": 83.92857142857143, "test": 82.66806722689076, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 7, "method": "FaceNet", "classifier": "svm", "val": 88.21428571428571, "test": 84.45378151260505, "hp": {"scale": "global", "C": 1}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 7, "method": "FaceNet", "classifier": "src", "val": 86.78571428571429, "test": 85.08403361344537, "hp": {"alpha": 0.001}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 8, "method": "FaceNet", "classifier": "nn", "val": 87.85714285714286, "test": 85.81932773109243, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 8, "method": "FaceNet", "classifier": "wcos", "val": 87.85714285714286, "test": 85.71428571428571, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 8, "method": "FaceNet", "classifier": "ncm", "val": 86.07142857142858, "test": 85.29411764705883, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 8, "method": "FaceNet", "classifier": "svm", "val": 88.57142857142857, "test": 86.65966386554622, "hp": {"scale": "global", "C": 0.1}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 8, "method": "FaceNet", "classifier": "src", "val": 88.92857142857142, "test": 87.18487394957984, "hp": {"alpha": 0.05}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 9, "method": "FaceNet", "classifier": "nn", "val": 83.92857142857143, "test": 84.66386554621849, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 9, "method": "FaceNet", "classifier": "wcos", "val": 84.28571428571429, "test": 85.08403361344537, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 9, "method": "FaceNet", "classifier": "ncm", "val": 85.35714285714285, "test": 83.71848739495799, "hp": {}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 9, "method": "FaceNet", "classifier": "svm", "val": 86.78571428571429, "test": 84.66386554621849, "hp": {"scale": "whiten", "C": 0.01}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 9, "method": "FaceNet", "classifier": "src", "val": 85.71428571428571, "test": 86.76470588235294, "hp": {"alpha": 0.001}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 30, "seed": 0, "method": "FaceNet", "classifier": "nn", "val": 87.85714285714286, "test": 86.90476190476191, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 0, "method": "FaceNet", "classifier": "wcos", "val": 87.14285714285714, "test": 87.5, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 0, "method": "FaceNet", "classifier": "ncm", "val": 85.0, "test": 84.97023809523809, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 0, "method": "FaceNet", "classifier": "svm", "val": 87.85714285714286, "test": 90.17857142857143, "hp": {"scale": "global", "C": 1}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 0, "method": "FaceNet", "classifier": "src", "val": 88.92857142857142, "test": 88.83928571428571, "hp": {"alpha": 0.001}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 1, "method": "FaceNet", "classifier": "nn", "val": 85.35714285714285, "test": 85.86309523809523, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 1, "method": "FaceNet", "classifier": "wcos", "val": 85.71428571428571, "test": 85.86309523809523, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 1, "method": "FaceNet", "classifier": "ncm", "val": 82.5, "test": 83.48214285714286, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 1, "method": "FaceNet", "classifier": "svm", "val": 86.07142857142858, "test": 86.30952380952381, "hp": {"scale": "global", "C": 10}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 1, "method": "FaceNet", "classifier": "src", "val": 87.5, "test": 87.20238095238095, "hp": {"alpha": 0.001}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 2, "method": "FaceNet", "classifier": "nn", "val": 88.21428571428571, "test": 86.16071428571429, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 2, "method": "FaceNet", "classifier": "wcos", "val": 88.92857142857142, "test": 86.45833333333334, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 2, "method": "FaceNet", "classifier": "ncm", "val": 86.07142857142858, "test": 84.82142857142857, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 2, "method": "FaceNet", "classifier": "svm", "val": 88.92857142857142, "test": 87.94642857142857, "hp": {"scale": "global", "C": 1}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 2, "method": "FaceNet", "classifier": "src", "val": 88.57142857142857, "test": 87.05357142857143, "hp": {"alpha": 0.001}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 3, "method": "FaceNet", "classifier": "nn", "val": 85.71428571428571, "test": 87.35119047619048, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 3, "method": "FaceNet", "classifier": "wcos", "val": 85.35714285714285, "test": 87.79761904761905, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 3, "method": "FaceNet", "classifier": "ncm", "val": 84.28571428571429, "test": 85.26785714285714, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 3, "method": "FaceNet", "classifier": "svm", "val": 87.5, "test": 88.54166666666666, "hp": {"scale": "global", "C": 1}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 3, "method": "FaceNet", "classifier": "src", "val": 87.5, "test": 88.09523809523809, "hp": {"alpha": 0.001}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 4, "method": "FaceNet", "classifier": "nn", "val": 85.35714285714285, "test": 84.52380952380952, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 4, "method": "FaceNet", "classifier": "wcos", "val": 85.71428571428571, "test": 84.97023809523809, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 4, "method": "FaceNet", "classifier": "ncm", "val": 83.92857142857143, "test": 84.67261904761905, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 4, "method": "FaceNet", "classifier": "svm", "val": 86.78571428571429, "test": 88.39285714285714, "hp": {"scale": "global", "C": 1}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 4, "method": "FaceNet", "classifier": "src", "val": 86.07142857142858, "test": 87.5, "hp": {"alpha": 0.001}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 5, "method": "FaceNet", "classifier": "nn", "val": 88.92857142857142, "test": 87.79761904761905, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 5, "method": "FaceNet", "classifier": "wcos", "val": 88.57142857142857, "test": 88.09523809523809, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 5, "method": "FaceNet", "classifier": "ncm", "val": 83.21428571428572, "test": 83.77976190476191, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 5, "method": "FaceNet", "classifier": "svm", "val": 87.5, "test": 89.58333333333334, "hp": {"scale": "global", "C": 1}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 5, "method": "FaceNet", "classifier": "src", "val": 89.28571428571429, "test": 89.73214285714286, "hp": {"alpha": 0.001}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 6, "method": "FaceNet", "classifier": "nn", "val": 81.42857142857143, "test": 87.79761904761905, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 6, "method": "FaceNet", "classifier": "wcos", "val": 81.42857142857143, "test": 88.09523809523809, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 6, "method": "FaceNet", "classifier": "ncm", "val": 80.35714285714286, "test": 84.97023809523809, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 6, "method": "FaceNet", "classifier": "svm", "val": 84.28571428571429, "test": 87.94642857142857, "hp": {"scale": "global", "C": 1}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 6, "method": "FaceNet", "classifier": "src", "val": 83.21428571428572, "test": 87.20238095238095, "hp": {"alpha": 0.001}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 7, "method": "FaceNet", "classifier": "nn", "val": 85.71428571428571, "test": 85.41666666666666, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 7, "method": "FaceNet", "classifier": "wcos", "val": 85.0, "test": 85.71428571428571, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 7, "method": "FaceNet", "classifier": "ncm", "val": 83.92857142857143, "test": 83.92857142857143, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 7, "method": "FaceNet", "classifier": "svm", "val": 86.78571428571429, "test": 84.82142857142857, "hp": {"scale": "global", "C": 0.1}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 7, "method": "FaceNet", "classifier": "src", "val": 87.85714285714286, "test": 86.75595238095238, "hp": {"alpha": 0.05}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 8, "method": "FaceNet", "classifier": "nn", "val": 90.0, "test": 85.41666666666666, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 8, "method": "FaceNet", "classifier": "wcos", "val": 89.64285714285715, "test": 85.56547619047619, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 8, "method": "FaceNet", "classifier": "ncm", "val": 86.78571428571429, "test": 84.07738095238095, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 8, "method": "FaceNet", "classifier": "svm", "val": 92.14285714285714, "test": 86.16071428571429, "hp": {"scale": "global", "C": 1}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 8, "method": "FaceNet", "classifier": "src", "val": 91.07142857142857, "test": 87.5, "hp": {"alpha": 0.05}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 9, "method": "FaceNet", "classifier": "nn", "val": 86.42857142857143, "test": 86.01190476190477, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 9, "method": "FaceNet", "classifier": "wcos", "val": 87.14285714285714, "test": 85.86309523809523, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 9, "method": "FaceNet", "classifier": "ncm", "val": 85.35714285714285, "test": 84.22619047619048, "hp": {}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 9, "method": "FaceNet", "classifier": "svm", "val": 87.85714285714286, "test": 87.64880952380952, "hp": {"scale": "global", "C": 1}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 9, "method": "FaceNet", "classifier": "src", "val": 88.92857142857142, "test": 87.05357142857143, "hp": {"alpha": 0.001}, "n_test": 672}

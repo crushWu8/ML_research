@@ -45,7 +45,7 @@ Accuracy against the number of components, for PCA and for Gaussian KPCA at thre
 * KPCA with $m=5$ traces the PCA curve.
 * Narrower kernels are clearly *worse*, not better.
 
-With every hyper-parameter — $k$ and $m$ — chosen on a separate validation split and the test set touched once:
+With every hyper-parameter — $k$ and $m$ — chosen on a separate validation split, the test set touched once, and 1-NN with Euclidean distance as the classifier:
 
 | Method | Yale Faces (5 train / subject) | Ext. Yale B (5) | (10) | (20) | (30) |
 |---|---|---|---|---|---|
@@ -53,7 +53,7 @@ With every hyper-parameter — $k$ and $m$ — chosen on a separate validation s
 | KPCA (Gaussian, $k$ and $m$ by validation) | 74.0 ± 6.1% | 37.1 ± 1.9% | 51.6 ± 1.7% | 65.7 ± 1.5% | 71.9 ± 1.7% |
 | PCA without the top 3 components | 78.1 ± 4.3% | 68.1 ± 1.8% | 79.6 ± 1.6% | 87.1 ± 1.2% | 90.1 ± 0.9% |
 
-Mean ± std of test accuracy over 20 (Yale) or 10 (Extended Yale B) random splits; 672–1,372 test images per Extended Yale B split. KPCA and PCA are within one point everywhere. The last row is a hint for Part 4: throwing away the three "lighting" eigenfaces is worth 17–31 points on Extended Yale B.
+Mean ± std of test accuracy over 20 (Yale) or 10 (Extended Yale B) random splits; 672–1,372 test images per Extended Yale B split. KPCA and PCA are within one point everywhere. The last row is a hint for Part 4: throwing away the three "lighting" eigenfaces is worth 17–31 points on Extended Yale B. All of these numbers end with 1-NN on Euclidean distance; [Part 4](04-fisherfaces-lda.md#does-the-classifier-matter) shows that changing only that last step, to a whitened cosine distance or a linear SVM, lifts PCA and KPCA by 24 to 46 points on Extended Yale B.
 
 ## Why the kernel does not help
 
@@ -79,6 +79,6 @@ Compare the toy problems of Part 2, where KPCA won: there, neighbours in input s
 
 * Audit the data before comparing models: a 20-pixel strip of background was a perfect "face recogniser".
 * On cropped faces, Gaussian KPCA is at best equal to PCA; the width that ties is the width at which the kernel is linear.
-* PCA's leading components encode illumination. Dropping the first three already helps a lot — a hint that the problem is *which* directions are kept, not linearity.
+* PCA's leading components encode illumination. Dropping the first three already helps a lot — a hint that the problem is *which* directions are kept, and how much weight they get, not linearity.
 
-The fix is to tell the projection which images belong to the same person. That is LDA — [Part 4](04-fisherfaces-lda.md).
+One fix is to tell the projection which images belong to the same person. That is LDA — [Part 4](04-fisherfaces-lda.md), which also tries a second fix: measuring distances differently.

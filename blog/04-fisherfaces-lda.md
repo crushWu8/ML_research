@@ -4,7 +4,7 @@
 
 [Part 3](03-faces-pca-vs-kpca.md) ended with a diagnosis: PCA and Kernel PCA keep the directions of largest *variance*, and on faces under changing light the largest variance is the light. Neither method knows which images belong to the same person. Linear Discriminant Analysis does.
 
-Code: [`02_face_recognition.ipynb`](../02_face_recognition.ipynb), Sections 2, 3 and 5.
+Code: [`02_face_recognition.ipynb`](../02_face_recognition.ipynb), Sections 2, 3 and 5; the classifier comparison at the end is in [`experiments/`](../experiments/).
 
 ## Two scatter matrices
 
@@ -46,7 +46,7 @@ PCA's first two components are a lighting map in which six people overlap comple
 
 ## Results
 
-Same protocol as Part 3: every hyper-parameter (PCA/KPCA dimension $p$ before LDA, kernel width) chosen on a validation split, test set used once, mean ± std over random splits.
+Same protocol as Part 3, including the classifier at the end (1-NN, Euclidean distance): every hyper-parameter (PCA/KPCA dimension $p$ before LDA, kernel width) chosen on a validation split, test set used once, mean ± std over random splits.
 
 | Method | Yale Faces (5 train / subject) | Ext. Yale B (5) | (10) | (20) | (30) |
 |---|---|---|---|---|---|
@@ -57,7 +57,7 @@ Same protocol as Part 3: every hyper-parameter (PCA/KPCA dimension $p$ before LD
 
 ![Honest comparison across methods and training sizes](../figures/face_honest_comparison.png)
 
-* **Fisherfaces win everywhere**: +17 points on Yale Faces, +24 to +37 points on Extended Yale B. The gain is largest when each person has only a few training images — exactly when PCA's lighting directions dominate.
+* **With this classifier, Fisherfaces win everywhere**: +17 points on Yale Faces, +24 to +37 points on Extended Yale B. The gain is largest when each person has only a few training images — exactly when PCA's lighting directions dominate. How much of the gain is due to the 1-NN is the subject of [the last section](#does-the-classifier-matter).
 * **The kernel adds nothing on top.** KPCA + LDA ties PCA + LDA with 20+ training images per subject and is slightly worse with fewer, as expected from Part 3: the kernel width that works is near-linear, and the extra tuning knob costs a little with little validation data.
 
 ![Accuracy vs the dimension before LDA](../figures/face_accuracy_vs_components.png)
@@ -68,13 +68,60 @@ The right panel above shows LDA's accuracy as a function of the PCA dimension $p
 
 Part 3 showed that the problem with Eigenfaces is not linearity but *which* directions are kept. PCA ranks directions by total variance; on faces under changing light, the top of that ranking is illumination. LDA ranks directions by the ratio of between-person to within-person variance. Lighting changes a person's images a lot (large $w^TS_Ww$) without telling people apart (small $w^TS_Bw$), so lighting directions get a ratio near zero and are discarded — LDA learns to ignore lighting from the labels alone, without being told what lighting is.
 
-That is also why a kernel cannot do the same job. A Gaussian kernel only knows distances in pixel space, and in pixel space two differently lit images of one person are far apart. No choice of σ changes that; information about *who is who* has to come from the labels.
+That is also why a kernel cannot do the same job. A Gaussian kernel only knows distances in pixel space, and in pixel space two differently lit images of one person are far apart. No choice of σ changes that. Something has to tell the method which directions to ignore: here the labels do it. The next section shows a second way, which needs no labels and works surprisingly well on this dataset.
+
+## Does the classifier matter?
+
+Every number so far, in Part 3 and above, ends the same way: project the test face, then give it the label of the nearest training image in Euclidean distance (1-NN). That last step was never questioned. The comparison below keeps everything else (crops, splits, feature extractors, validation protocol) and swaps only the classifier, with each classifier's own settings also chosen on the validation split:
+
+* **1-NN, whitened + cosine:** divide every coordinate by its standard deviation on the training set, then take the nearest training image by cosine similarity.
+* **Nearest class mean:** the nearest per-person mean, Euclidean.
+* **Linear SVM:** one-vs-rest, with its regularisation $C$ chosen on validation.
+* **SRC** (sparse representation classification; Wright et al., 2009): write the test face $b$ as a sparse combination of all training faces $A$, $\min_x \tfrac12\lVert b-Ax\rVert^2+\alpha\lVert x\rVert_1$, and pick the person whose own coefficients reconstruct it with the smallest residual.
+
+The three most instructive classifiers per feature method; bold is the best in each column (all five classifiers are in the figure, and in [Section 4.7 of the report](../REPORT.md#47-does-the-classifier-matter)):
+
+| Features | Classifier | Yale Faces (5 train / subject) | Ext. Yale B (5) | (10) | (20) | (30) |
+|---|---|---|---|---|---|---|
+| PCA | 1-NN | 74.4 ± 5.3% | 37.4 ± 1.8% | 51.9 ± 1.7% | 65.8 ± 1.4% | 72.6 ± 1.5% |
+| | whitened + cosine | 81.2 ± 6.5% | 82.0 ± 1.8% | 90.8 ± 0.8% | 95.2 ± 0.8% | 96.5 ± 0.7% |
+| | linear SVM | 95.3 ± 2.5% | **82.9 ± 2.1%** | 92.0 ± 1.3% | 96.6 ± 0.6% | 98.1 ± 0.6% |
+| KPCA | 1-NN | 74.0 ± 6.1% | 37.1 ± 1.9% | 51.6 ± 1.7% | 65.7 ± 1.5% | 71.9 ± 1.7% |
+| | whitened + cosine | 79.2 ± 5.2% | 77.7 ± 2.1% | 88.4 ± 1.1% | 93.7 ± 1.0% | 95.7 ± 0.8% |
+| | linear SVM | 93.8 ± 3.3% | 80.5 ± 2.2% | 91.1 ± 0.9% | 96.2 ± 0.9% | 97.4 ± 0.5% |
+| PCA + LDA | 1-NN | 91.0 ± 4.6% | 74.8 ± 2.4% | 87.5 ± 1.3% | 94.1 ± 1.4% | 96.9 ± 0.9% |
+| | whitened + cosine | 94.6 ± 4.0% | 82.5 ± 1.6% | 92.0 ± 1.1% | 96.2 ± 1.5% | 98.2 ± 0.5% |
+| | linear SVM | **96.1 ± 2.7%** | 82.2 ± 2.1% | **92.4 ± 0.8%** | **97.0 ± 0.4%** | **98.3 ± 0.4%** |
+| KPCA + LDA | 1-NN | 87.9 ± 4.6% | 71.9 ± 3.2% | 86.4 ± 1.2% | 94.1 ± 1.0% | 96.9 ± 0.8% |
+| | whitened + cosine | 93.3 ± 4.4% | 79.9 ± 1.9% | 90.8 ± 1.0% | 96.2 ± 0.8% | 97.8 ± 0.6% |
+| | linear SVM | 94.0 ± 3.1% | 79.9 ± 2.2% | 91.5 ± 0.9% | 96.4 ± 0.6% | 97.6 ± 0.6% |
+
+![Same features and splits, different final classifier](../figures/face_classifier_comparison.png)
+
+**Most of the Eigenface failure was the distance, not the projection.** On Extended Yale B, whitening lifts PCA from 37–73% to 82–97%, by 24 to 45 points and in every one of the 40 splits, without labels and without training anything. The reason is a line of linear algebra. In PCA coordinates the squared Euclidean distance is a sum over components, and component $j$ contributes on average in proportion to its variance $\lambda_j$. The first three components, the lighting, hold 72% of the pixel variance (with 20 training images per person), so the nearest training image is simply the one lit most similarly. Whitening divides coordinate $j$ by $\sqrt{\lambda_j}$ and gives every component the same weight; because PCA coordinates are uncorrelated on the training set, Euclidean distance after whitening is exactly the Mahalanobis distance of the training data. Part 3 removed the top three components and gained 17–31 points; whitening is the gentler version of the same idea, and gains more.
+
+**LDA's big advantage is mostly a 1-NN effect.** Gain of PCA + LDA over PCA with the same classifier, in points:
+
+| Classifier | Yale Faces (5 train / subject) | Ext. Yale B (5) | (10) | (20) | (30) |
+|---|---|---|---|---|---|
+| 1-NN | +16.6 | +37.4 | +35.7 | +28.3 | +24.4 |
+| whitened + cosine | +13.3 | +0.5 | +1.2 | +1.0 | +1.7 |
+| linear SVM | +0.8 | −0.6 | +0.4 | +0.3 | +0.2 |
+
+On Extended Yale B the nuisance is lighting, and it sits in a few high-variance directions, so whitening, which uses no labels, already removes nearly all of LDA's advantage. On Yale Faces the nuisance (expression, glasses and three lighting directions, with only 5 images per person) is spread over many components, so labels are needed. But they can enter through the classifier instead of the projection: a linear SVM learns its own discriminative directions from the labels, and with it PCA alone comes within a point of PCA + LDA. Fisherfaces remain the clearest picture of the class structure (the 2-D plot above) and the most compact representation (27 numbers per face on Extended Yale B); they are just not the only route to the accuracy.
+
+**The kernel still does not help.** With every classifier except nearest class mean, KPCA is 0.1 to 4.4 points below PCA, and KPCA + LDA 0 to 3.1 points below PCA + LDA. A better classifier does not uncover a nonlinear advantage.
+
+**The best pipeline** is PCA + LDA followed by a linear SVM: 96.1% on Yale Faces and 82–98% on Extended Yale B, against 91.0% and 75–97% for Fisherfaces with 1-NN. It beats Fisherfaces + 1-NN in 17 of 20 Yale splits (2 ties) and in all 40 Extended Yale B splits. The other two classifiers are less useful. SRC catches up with whitening from 20 training images per person on, but falls behind with 5 (72.4% vs 82.0% on PCA): a face under a new light can only be assembled from enough images of the same person under other lights. Nearest class mean does as well as 1-NN after LDA but fails on PCA features (17–25% on Extended Yale B), most likely because each person's mean averages whichever lights happened to be drawn for that person, so the means differ mainly in lighting.
+
+**A pretrained network as a yardstick.** FaceNet (Schroff et al., 2015), an Inception-ResNet trained on VGGFace2, about 3.3 million web photos of 9,000 people (Cao et al., 2018), turns the same crops into fixed 512-dimensional embeddings, with no fine-tuning. It recognises every Yale test face (100% in all 20 splits) but reaches only 80–88% on Extended Yale B. From 10 training images per person on, every linear pipeline above that whitens or uses an SVM beats it (at 20 images with the SVM: 86.1% against 96–97%). Its curve is nearly flat, because the embedding is fixed and more training images barely help, and extreme side lighting is probably rare among web photos. The comparison is not entirely fair to it: grey images, a simple detector crop instead of landmark alignment, no fine-tuning.
 
 ## Limits
 
 * At most $C-1$ discriminant directions, and LDA needs several images per person to estimate $S_W$.
+* Its large win over Eigenfaces is partly a win over Euclidean 1-NN: with whitening or a linear SVM, PCA comes within 2 points of it on Extended Yale B, and with an SVM within 1 point on Yale Faces.
 * Linear in the PCA features: large pose changes remain hard.
-* It separates the people it was trained on; new people need retraining (or a learned metric, which is where deep face embeddings took over).
+* It separates the people it was trained on; new people need retraining (or a learned metric, which is where deep face embeddings took over, although, as above, an embedding trained on web photos does not automatically handle lab lighting).
 
 ## Series summary
 
@@ -84,5 +131,7 @@ That is also why a kernel cannot do the same job. A Gaussian kernel only knows d
 | Labels | no | no | yes |
 | Strength | fast, linear structure | nonlinear low-dimensional structure | removes within-class nuisance variation |
 | On faces under changing light | keeps lighting | = PCA at useful σ | keeps identity |
+| Ext. Yale B, 1-NN (5 → 30 train / person) | 37.4 → 72.6% | 37.1 → 71.9% | 74.8 → 96.9% |
+| … with a linear SVM instead | 82.9 → 98.1% | 80.5 → 97.4% | 82.2 → 98.3% |
 
-Linear algebra does all of the work: every method in this series is an eigenproblem, and the difference between them is only which matrix gets diagonalised.
+Linear algebra does all of the work: every method in this series is an eigenproblem, and the difference between them is only which matrix gets diagonalised. The last comparison adds one more piece of linear algebra that matters just as much: the metric in which the resulting coordinates are compared.
