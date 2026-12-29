@@ -1,0 +1,480 @@
+{"dataset": "yale", "n_train": 5, "seed": 0, "method": "PCA", "classifier": "wnn", "val": 84.44444444444444, "test": 82.22222222222221, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 0, "method": "PCA", "classifier": "wncm", "val": 97.77777777777777, "test": 95.55555555555556, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 0, "method": "PCA", "classifier": "wmean", "val": 95.55555555555556, "test": 95.55555555555556, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 0, "method": "PCA", "classifier": "gmean", "val": 71.11111111111111, "test": 73.33333333333333, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 0, "method": "KPCA", "classifier": "wnn", "val": 84.44444444444444, "test": 75.55555555555556, "hp": {"m": 2, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 0, "method": "KPCA", "classifier": "wncm", "val": 95.55555555555556, "test": 95.55555555555556, "hp": {"m": 5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 0, "method": "KPCA", "classifier": "wmean", "val": 95.55555555555556, "test": 95.55555555555556, "hp": {"m": 5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 0, "method": "KPCA", "classifier": "gmean", "val": 80.0, "test": 71.11111111111111, "hp": {"m": 0.5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 1, "method": "PCA", "classifier": "wnn", "val": 77.77777777777779, "test": 46.666666666666664, "hp": {"k": 5}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 1, "method": "PCA", "classifier": "wncm", "val": 95.55555555555556, "test": 91.11111111111111, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 1, "method": "PCA", "classifier": "wmean", "val": 95.55555555555556, "test": 93.33333333333333, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 1, "method": "PCA", "classifier": "gmean", "val": 75.55555555555556, "test": 64.44444444444444, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 1, "method": "KPCA", "classifier": "wnn", "val": 80.0, "test": 62.22222222222222, "hp": {"m": 1, "k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 1, "method": "KPCA", "classifier": "wncm", "val": 93.33333333333333, "test": 91.11111111111111, "hp": {"m": 5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 1, "method": "KPCA", "classifier": "wmean", "val": 93.33333333333333, "test": 93.33333333333333, "hp": {"m": 5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 1, "method": "KPCA", "classifier": "gmean", "val": 84.44444444444444, "test": 66.66666666666666, "hp": {"m": 2, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 2, "method": "PCA", "classifier": "wnn", "val": 77.77777777777779, "test": 68.88888888888889, "hp": {"k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 2, "method": "PCA", "classifier": "wncm", "val": 93.33333333333333, "test": 93.33333333333333, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 2, "method": "PCA", "classifier": "wmean", "val": 95.55555555555556, "test": 93.33333333333333, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 2, "method": "PCA", "classifier": "gmean", "val": 71.11111111111111, "test": 62.22222222222222, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 2, "method": "KPCA", "classifier": "wnn", "val": 77.77777777777779, "test": 73.33333333333333, "hp": {"m": 2, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 2, "method": "KPCA", "classifier": "wncm", "val": 91.11111111111111, "test": 91.11111111111111, "hp": {"m": 5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 2, "method": "KPCA", "classifier": "wmean", "val": 91.11111111111111, "test": 91.11111111111111, "hp": {"m": 5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 2, "method": "KPCA", "classifier": "gmean", "val": 75.55555555555556, "test": 75.55555555555556, "hp": {"m": 0.5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 3, "method": "PCA", "classifier": "wnn", "val": 77.77777777777779, "test": 75.55555555555556, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 3, "method": "PCA", "classifier": "wncm", "val": 93.33333333333333, "test": 91.11111111111111, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 3, "method": "PCA", "classifier": "wmean", "val": 95.55555555555556, "test": 93.33333333333333, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 3, "method": "PCA", "classifier": "gmean", "val": 60.0, "test": 57.77777777777777, "hp": {"k": 10}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 3, "method": "KPCA", "classifier": "wnn", "val": 82.22222222222221, "test": 84.44444444444444, "hp": {"m": 5, "k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 3, "method": "KPCA", "classifier": "wncm", "val": 93.33333333333333, "test": 95.55555555555556, "hp": {"m": 5, "k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 3, "method": "KPCA", "classifier": "wmean", "val": 95.55555555555556, "test": 91.11111111111111, "hp": {"m": 5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 3, "method": "KPCA", "classifier": "gmean", "val": 71.11111111111111, "test": 71.11111111111111, "hp": {"m": 0.5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 4, "method": "PCA", "classifier": "wnn", "val": 82.22222222222221, "test": 82.22222222222221, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 4, "method": "PCA", "classifier": "wncm", "val": 93.33333333333333, "test": 93.33333333333333, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 4, "method": "PCA", "classifier": "wmean", "val": 95.55555555555556, "test": 95.55555555555556, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 4, "method": "PCA", "classifier": "gmean", "val": 66.66666666666666, "test": 64.44444444444444, "hp": {"k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 4, "method": "KPCA", "classifier": "wnn", "val": 82.22222222222221, "test": 75.55555555555556, "hp": {"m": 5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 4, "method": "KPCA", "classifier": "wncm", "val": 93.33333333333333, "test": 95.55555555555556, "hp": {"m": 5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 4, "method": "KPCA", "classifier": "wmean", "val": 93.33333333333333, "test": 97.77777777777777, "hp": {"m": 5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 4, "method": "KPCA", "classifier": "gmean", "val": 77.77777777777779, "test": 68.88888888888889, "hp": {"m": 1, "k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 5, "method": "PCA", "classifier": "wnn", "val": 75.55555555555556, "test": 71.11111111111111, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 5, "method": "PCA", "classifier": "wncm", "val": 86.66666666666667, "test": 100.0, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 5, "method": "PCA", "classifier": "wmean", "val": 86.66666666666667, "test": 97.77777777777777, "hp": {"k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 5, "method": "PCA", "classifier": "gmean", "val": 64.44444444444444, "test": 80.0, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 5, "method": "KPCA", "classifier": "wnn", "val": 73.33333333333333, "test": 73.33333333333333, "hp": {"m": 2, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 5, "method": "KPCA", "classifier": "wncm", "val": 84.44444444444444, "test": 100.0, "hp": {"m": 5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 5, "method": "KPCA", "classifier": "wmean", "val": 84.44444444444444, "test": 95.55555555555556, "hp": {"m": 5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 5, "method": "KPCA", "classifier": "gmean", "val": 66.66666666666666, "test": 80.0, "hp": {"m": 1, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 6, "method": "PCA", "classifier": "wnn", "val": 75.55555555555556, "test": 82.22222222222221, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 6, "method": "PCA", "classifier": "wncm", "val": 95.55555555555556, "test": 95.55555555555556, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 6, "method": "PCA", "classifier": "wmean", "val": 97.77777777777777, "test": 97.77777777777777, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 6, "method": "PCA", "classifier": "gmean", "val": 66.66666666666666, "test": 71.11111111111111, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 6, "method": "KPCA", "classifier": "wnn", "val": 73.33333333333333, "test": 82.22222222222221, "hp": {"m": 5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 6, "method": "KPCA", "classifier": "wncm", "val": 91.11111111111111, "test": 97.77777777777777, "hp": {"m": 5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 6, "method": "KPCA", "classifier": "wmean", "val": 91.11111111111111, "test": 97.77777777777777, "hp": {"m": 5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 6, "method": "KPCA", "classifier": "gmean", "val": 75.55555555555556, "test": 82.22222222222221, "hp": {"m": 1, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 7, "method": "PCA", "classifier": "wnn", "val": 91.11111111111111, "test": 80.0, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 7, "method": "PCA", "classifier": "wncm", "val": 95.55555555555556, "test": 93.33333333333333, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 7, "method": "PCA", "classifier": "wmean", "val": 100.0, "test": 95.55555555555556, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 7, "method": "PCA", "classifier": "gmean", "val": 73.33333333333333, "test": 68.88888888888889, "hp": {"k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 7, "method": "KPCA", "classifier": "wnn", "val": 88.88888888888889, "test": 80.0, "hp": {"m": 5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 7, "method": "KPCA", "classifier": "wncm", "val": 97.77777777777777, "test": 88.88888888888889, "hp": {"m": 2, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 7, "method": "KPCA", "classifier": "wmean", "val": 97.77777777777777, "test": 84.44444444444444, "hp": {"m": 2, "k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 7, "method": "KPCA", "classifier": "gmean", "val": 86.66666666666667, "test": 77.77777777777779, "hp": {"m": 1, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 8, "method": "PCA", "classifier": "wnn", "val": 77.77777777777779, "test": 82.22222222222221, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 8, "method": "PCA", "classifier": "wncm", "val": 95.55555555555556, "test": 97.77777777777777, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 8, "method": "PCA", "classifier": "wmean", "val": 97.77777777777777, "test": 97.77777777777777, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 8, "method": "PCA", "classifier": "gmean", "val": 75.55555555555556, "test": 77.77777777777779, "hp": {"k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 8, "method": "KPCA", "classifier": "wnn", "val": 77.77777777777779, "test": 86.66666666666667, "hp": {"m": 2, "k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 8, "method": "KPCA", "classifier": "wncm", "val": 93.33333333333333, "test": 97.77777777777777, "hp": {"m": 5, "k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 8, "method": "KPCA", "classifier": "wmean", "val": 93.33333333333333, "test": 97.77777777777777, "hp": {"m": 5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 8, "method": "KPCA", "classifier": "gmean", "val": 77.77777777777779, "test": 84.44444444444444, "hp": {"m": 2, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 9, "method": "PCA", "classifier": "wnn", "val": 75.55555555555556, "test": 77.77777777777779, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 9, "method": "PCA", "classifier": "wncm", "val": 86.66666666666667, "test": 97.77777777777777, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 9, "method": "PCA", "classifier": "wmean", "val": 86.66666666666667, "test": 95.55555555555556, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 9, "method": "PCA", "classifier": "gmean", "val": 71.11111111111111, "test": 77.77777777777779, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 9, "method": "KPCA", "classifier": "wnn", "val": 75.55555555555556, "test": 80.0, "hp": {"m": 1, "k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 9, "method": "KPCA", "classifier": "wncm", "val": 84.44444444444444, "test": 97.77777777777777, "hp": {"m": 5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 9, "method": "KPCA", "classifier": "wmean", "val": 86.66666666666667, "test": 97.77777777777777, "hp": {"m": 5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 9, "method": "KPCA", "classifier": "gmean", "val": 77.77777777777779, "test": 82.22222222222221, "hp": {"m": 2, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 10, "method": "PCA", "classifier": "wnn", "val": 82.22222222222221, "test": 71.11111111111111, "hp": {"k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 10, "method": "PCA", "classifier": "wncm", "val": 91.11111111111111, "test": 97.77777777777777, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 10, "method": "PCA", "classifier": "wmean", "val": 91.11111111111111, "test": 97.77777777777777, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 10, "method": "PCA", "classifier": "gmean", "val": 80.0, "test": 62.22222222222222, "hp": {"k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 10, "method": "KPCA", "classifier": "wnn", "val": 82.22222222222221, "test": 64.44444444444444, "hp": {"m": 1, "k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 10, "method": "KPCA", "classifier": "wncm", "val": 86.66666666666667, "test": 91.11111111111111, "hp": {"m": 5, "k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 10, "method": "KPCA", "classifier": "wmean", "val": 86.66666666666667, "test": 93.33333333333333, "hp": {"m": 5, "k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 10, "method": "KPCA", "classifier": "gmean", "val": 80.0, "test": 62.22222222222222, "hp": {"m": 1, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 11, "method": "PCA", "classifier": "wnn", "val": 88.88888888888889, "test": 68.88888888888889, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 11, "method": "PCA", "classifier": "wncm", "val": 100.0, "test": 93.33333333333333, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 11, "method": "PCA", "classifier": "wmean", "val": 100.0, "test": 95.55555555555556, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 11, "method": "PCA", "classifier": "gmean", "val": 75.55555555555556, "test": 60.0, "hp": {"k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 11, "method": "KPCA", "classifier": "wnn", "val": 88.88888888888889, "test": 68.88888888888889, "hp": {"m": 2, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 11, "method": "KPCA", "classifier": "wncm", "val": 95.55555555555556, "test": 84.44444444444444, "hp": {"m": 5, "k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 11, "method": "KPCA", "classifier": "wmean", "val": 95.55555555555556, "test": 84.44444444444444, "hp": {"m": 5, "k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 11, "method": "KPCA", "classifier": "gmean", "val": 86.66666666666667, "test": 71.11111111111111, "hp": {"m": 0.5, "k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 12, "method": "PCA", "classifier": "wnn", "val": 88.88888888888889, "test": 80.0, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 12, "method": "PCA", "classifier": "wncm", "val": 97.77777777777777, "test": 97.77777777777777, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 12, "method": "PCA", "classifier": "wmean", "val": 97.77777777777777, "test": 97.77777777777777, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 12, "method": "PCA", "classifier": "gmean", "val": 62.22222222222222, "test": 60.0, "hp": {"k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 12, "method": "KPCA", "classifier": "wnn", "val": 86.66666666666667, "test": 75.55555555555556, "hp": {"m": 2, "k": 10}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 12, "method": "KPCA", "classifier": "wncm", "val": 95.55555555555556, "test": 95.55555555555556, "hp": {"m": 5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 12, "method": "KPCA", "classifier": "wmean", "val": 95.55555555555556, "test": 88.88888888888889, "hp": {"m": 2, "k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 12, "method": "KPCA", "classifier": "gmean", "val": 88.88888888888889, "test": 75.55555555555556, "hp": {"m": 0.5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 13, "method": "PCA", "classifier": "wnn", "val": 80.0, "test": 82.22222222222221, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 13, "method": "PCA", "classifier": "wncm", "val": 97.77777777777777, "test": 97.77777777777777, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 13, "method": "PCA", "classifier": "wmean", "val": 97.77777777777777, "test": 100.0, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 13, "method": "PCA", "classifier": "gmean", "val": 68.88888888888889, "test": 71.11111111111111, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 13, "method": "KPCA", "classifier": "wnn", "val": 80.0, "test": 84.44444444444444, "hp": {"m": 5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 13, "method": "KPCA", "classifier": "wncm", "val": 95.55555555555556, "test": 100.0, "hp": {"m": 5, "k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 13, "method": "KPCA", "classifier": "wmean", "val": 97.77777777777777, "test": 100.0, "hp": {"m": 5, "k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 13, "method": "KPCA", "classifier": "gmean", "val": 77.77777777777779, "test": 80.0, "hp": {"m": 1, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 14, "method": "PCA", "classifier": "wnn", "val": 80.0, "test": 75.55555555555556, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 14, "method": "PCA", "classifier": "wncm", "val": 97.77777777777777, "test": 95.55555555555556, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 14, "method": "PCA", "classifier": "wmean", "val": 97.77777777777777, "test": 95.55555555555556, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 14, "method": "PCA", "classifier": "gmean", "val": 75.55555555555556, "test": 71.11111111111111, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 14, "method": "KPCA", "classifier": "wnn", "val": 80.0, "test": 73.33333333333333, "hp": {"m": 1, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 14, "method": "KPCA", "classifier": "wncm", "val": 95.55555555555556, "test": 95.55555555555556, "hp": {"m": 5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 14, "method": "KPCA", "classifier": "wmean", "val": 95.55555555555556, "test": 95.55555555555556, "hp": {"m": 5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 14, "method": "KPCA", "classifier": "gmean", "val": 82.22222222222221, "test": 71.11111111111111, "hp": {"m": 1, "k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 15, "method": "PCA", "classifier": "wnn", "val": 77.77777777777779, "test": 80.0, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 15, "method": "PCA", "classifier": "wncm", "val": 95.55555555555556, "test": 91.11111111111111, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 15, "method": "PCA", "classifier": "wmean", "val": 97.77777777777777, "test": 93.33333333333333, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 15, "method": "PCA", "classifier": "gmean", "val": 62.22222222222222, "test": 75.55555555555556, "hp": {"k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 15, "method": "KPCA", "classifier": "wnn", "val": 71.11111111111111, "test": 82.22222222222221, "hp": {"m": 2, "k": 10}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 15, "method": "KPCA", "classifier": "wncm", "val": 95.55555555555556, "test": 91.11111111111111, "hp": {"m": 5, "k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 15, "method": "KPCA", "classifier": "wmean", "val": 95.55555555555556, "test": 91.11111111111111, "hp": {"m": 5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 15, "method": "KPCA", "classifier": "gmean", "val": 71.11111111111111, "test": 84.44444444444444, "hp": {"m": 0.5, "k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 16, "method": "PCA", "classifier": "wnn", "val": 84.44444444444444, "test": 82.22222222222221, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 16, "method": "PCA", "classifier": "wncm", "val": 100.0, "test": 95.55555555555556, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 16, "method": "PCA", "classifier": "wmean", "val": 100.0, "test": 95.55555555555556, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 16, "method": "PCA", "classifier": "gmean", "val": 64.44444444444444, "test": 71.11111111111111, "hp": {"k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 16, "method": "KPCA", "classifier": "wnn", "val": 88.88888888888889, "test": 75.55555555555556, "hp": {"m": 5, "k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 16, "method": "KPCA", "classifier": "wncm", "val": 97.77777777777777, "test": 93.33333333333333, "hp": {"m": 5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 16, "method": "KPCA", "classifier": "wmean", "val": 97.77777777777777, "test": 95.55555555555556, "hp": {"m": 5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 16, "method": "KPCA", "classifier": "gmean", "val": 75.55555555555556, "test": 80.0, "hp": {"m": 0.5, "k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 17, "method": "PCA", "classifier": "wnn", "val": 77.77777777777779, "test": 77.77777777777779, "hp": {"k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 17, "method": "PCA", "classifier": "wncm", "val": 86.66666666666667, "test": 100.0, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 17, "method": "PCA", "classifier": "wmean", "val": 91.11111111111111, "test": 100.0, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 17, "method": "PCA", "classifier": "gmean", "val": 62.22222222222222, "test": 71.11111111111111, "hp": {"k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 17, "method": "KPCA", "classifier": "wnn", "val": 75.55555555555556, "test": 80.0, "hp": {"m": 5, "k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 17, "method": "KPCA", "classifier": "wncm", "val": 86.66666666666667, "test": 100.0, "hp": {"m": 5, "k": 50}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 17, "method": "KPCA", "classifier": "wmean", "val": 86.66666666666667, "test": 100.0, "hp": {"m": 5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 17, "method": "KPCA", "classifier": "gmean", "val": 71.11111111111111, "test": 80.0, "hp": {"m": 0.5, "k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 18, "method": "PCA", "classifier": "wnn", "val": 86.66666666666667, "test": 77.77777777777779, "hp": {"k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 18, "method": "PCA", "classifier": "wncm", "val": 100.0, "test": 91.11111111111111, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 18, "method": "PCA", "classifier": "wmean", "val": 100.0, "test": 93.33333333333333, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 18, "method": "PCA", "classifier": "gmean", "val": 80.0, "test": 68.88888888888889, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 18, "method": "KPCA", "classifier": "wnn", "val": 82.22222222222221, "test": 71.11111111111111, "hp": {"m": 2, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 18, "method": "KPCA", "classifier": "wncm", "val": 97.77777777777777, "test": 91.11111111111111, "hp": {"m": 5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 18, "method": "KPCA", "classifier": "wmean", "val": 97.77777777777777, "test": 93.33333333333333, "hp": {"m": 5, "k": 40}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 18, "method": "KPCA", "classifier": "gmean", "val": 80.0, "test": 73.33333333333333, "hp": {"m": 2, "k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 19, "method": "PCA", "classifier": "wnn", "val": 82.22222222222221, "test": 73.33333333333333, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 19, "method": "PCA", "classifier": "wncm", "val": 100.0, "test": 93.33333333333333, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 19, "method": "PCA", "classifier": "wmean", "val": 100.0, "test": 93.33333333333333, "hp": {"k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 19, "method": "PCA", "classifier": "gmean", "val": 62.22222222222222, "test": 60.0, "hp": {"k": 20}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 19, "method": "KPCA", "classifier": "wnn", "val": 77.77777777777779, "test": 73.33333333333333, "hp": {"m": 5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 19, "method": "KPCA", "classifier": "wncm", "val": 100.0, "test": 91.11111111111111, "hp": {"m": 5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 19, "method": "KPCA", "classifier": "wmean", "val": 100.0, "test": 91.11111111111111, "hp": {"m": 5, "k": 30}, "n_test": 45}
+{"dataset": "yale", "n_train": 5, "seed": 19, "method": "KPCA", "classifier": "gmean", "val": 75.55555555555556, "test": 75.55555555555556, "hp": {"m": 0.5, "k": 50}, "n_test": 45}
+{"dataset": "yaleB", "n_train": 5, "seed": 0, "method": "PCA", "classifier": "wnn", "val": 76.78571428571429, "test": 74.05247813411079, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 0, "method": "PCA", "classifier": "wncm", "val": 78.21428571428571, "test": 79.73760932944607, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 0, "method": "PCA", "classifier": "wmean", "val": 79.28571428571428, "test": 81.12244897959184, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 0, "method": "PCA", "classifier": "gmean", "val": 10.357142857142858, "test": 9.329446064139942, "hp": {"k": 75}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 0, "method": "KPCA", "classifier": "wnn", "val": 68.92857142857143, "test": 67.93002915451895, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 0, "method": "KPCA", "classifier": "wncm", "val": 76.78571428571429, "test": 77.91545189504373, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 0, "method": "KPCA", "classifier": "wmean", "val": 78.21428571428571, "test": 78.2798833819242, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 0, "method": "KPCA", "classifier": "gmean", "val": 31.428571428571427, "test": 35.05830903790088, "hp": {"m": 0.5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 1, "method": "PCA", "classifier": "wnn", "val": 78.21428571428571, "test": 73.32361516034986, "hp": {"k": 75}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 1, "method": "PCA", "classifier": "wncm", "val": 85.71428571428571, "test": 80.02915451895043, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 1, "method": "PCA", "classifier": "wmean", "val": 85.71428571428571, "test": 80.466472303207, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 1, "method": "PCA", "classifier": "gmean", "val": 12.857142857142856, "test": 11.807580174927114, "hp": {"k": 75}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 1, "method": "KPCA", "classifier": "wnn", "val": 74.28571428571429, "test": 68.29446064139941, "hp": {"m": 5, "k": 75}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 1, "method": "KPCA", "classifier": "wncm", "val": 83.21428571428572, "test": 77.98833819241983, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 1, "method": "KPCA", "classifier": "wmean", "val": 86.07142857142858, "test": 78.4256559766764, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 1, "method": "KPCA", "classifier": "gmean", "val": 32.5, "test": 33.89212827988338, "hp": {"m": 0.5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 2, "method": "PCA", "classifier": "wnn", "val": 72.14285714285714, "test": 73.9795918367347, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 2, "method": "PCA", "classifier": "wncm", "val": 79.28571428571428, "test": 81.77842565597668, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 2, "method": "PCA", "classifier": "wmean", "val": 79.64285714285714, "test": 82.21574344023324, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 2, "method": "PCA", "classifier": "gmean", "val": 11.428571428571429, "test": 11.005830903790088, "hp": {"k": 40}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 2, "method": "KPCA", "classifier": "wnn", "val": 70.0, "test": 69.38775510204081, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 2, "method": "KPCA", "classifier": "wncm", "val": 76.42857142857142, "test": 79.3731778425656, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 2, "method": "KPCA", "classifier": "wmean", "val": 77.14285714285715, "test": 79.51895043731778, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 2, "method": "KPCA", "classifier": "gmean", "val": 39.64285714285714, "test": 37.31778425655977, "hp": {"m": 0.5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 3, "method": "PCA", "classifier": "wnn", "val": 78.92857142857143, "test": 78.49854227405247, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 3, "method": "PCA", "classifier": "wncm", "val": 84.28571428571429, "test": 85.13119533527697, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 3, "method": "PCA", "classifier": "wmean", "val": 84.64285714285714, "test": 85.42274052478133, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 3, "method": "PCA", "classifier": "gmean", "val": 12.857142857142856, "test": 12.609329446064141, "hp": {"k": 50}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 3, "method": "KPCA", "classifier": "wnn", "val": 73.92857142857143, "test": 73.17784256559767, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 3, "method": "KPCA", "classifier": "wncm", "val": 81.78571428571428, "test": 83.74635568513119, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 3, "method": "KPCA", "classifier": "wmean", "val": 82.5, "test": 84.47521865889213, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 3, "method": "KPCA", "classifier": "gmean", "val": 36.78571428571429, "test": 35.13119533527696, "hp": {"m": 0.5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 4, "method": "PCA", "classifier": "wnn", "val": 76.07142857142857, "test": 76.16618075801749, "hp": {"k": 75}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 4, "method": "PCA", "classifier": "wncm", "val": 85.35714285714285, "test": 86.07871720116617, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 4, "method": "PCA", "classifier": "wmean", "val": 85.35714285714285, "test": 85.71428571428571, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 4, "method": "PCA", "classifier": "gmean", "val": 15.0, "test": 12.609329446064141, "hp": {"k": 50}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 4, "method": "KPCA", "classifier": "wnn", "val": 71.42857142857143, "test": 72.23032069970844, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 4, "method": "KPCA", "classifier": "wncm", "val": 83.57142857142857, "test": 83.89212827988338, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 4, "method": "KPCA", "classifier": "wmean", "val": 83.57142857142857, "test": 83.89212827988338, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 4, "method": "KPCA", "classifier": "gmean", "val": 40.0, "test": 35.64139941690962, "hp": {"m": 0.5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 5, "method": "PCA", "classifier": "wnn", "val": 73.92857142857143, "test": 76.45772594752187, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 5, "method": "PCA", "classifier": "wncm", "val": 83.21428571428572, "test": 83.96501457725948, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 5, "method": "PCA", "classifier": "wmean", "val": 83.92857142857143, "test": 85.20408163265306, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 5, "method": "PCA", "classifier": "gmean", "val": 12.142857142857142, "test": 10.131195335276969, "hp": {"k": 50}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 5, "method": "KPCA", "classifier": "wnn", "val": 72.5, "test": 74.9271137026239, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 5, "method": "KPCA", "classifier": "wncm", "val": 83.21428571428572, "test": 81.26822157434403, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 5, "method": "KPCA", "classifier": "wmean", "val": 82.85714285714286, "test": 81.85131195335276, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 5, "method": "KPCA", "classifier": "gmean", "val": 35.714285714285715, "test": 39.86880466472304, "hp": {"m": 0.5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 6, "method": "PCA", "classifier": "wnn", "val": 72.85714285714285, "test": 70.48104956268222, "hp": {"k": 75}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 6, "method": "PCA", "classifier": "wncm", "val": 82.5, "test": 81.12244897959184, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 6, "method": "PCA", "classifier": "wmean", "val": 86.42857142857143, "test": 81.70553935860059, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 6, "method": "PCA", "classifier": "gmean", "val": 13.928571428571429, "test": 10.204081632653061, "hp": {"k": 30}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 6, "method": "KPCA", "classifier": "wnn", "val": 72.14285714285714, "test": 67.3469387755102, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 6, "method": "KPCA", "classifier": "wncm", "val": 81.07142857142857, "test": 78.4256559766764, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 6, "method": "KPCA", "classifier": "wmean", "val": 82.14285714285714, "test": 78.2798833819242, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 6, "method": "KPCA", "classifier": "gmean", "val": 37.142857142857146, "test": 32.21574344023323, "hp": {"m": 0.5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 7, "method": "PCA", "classifier": "wnn", "val": 77.85714285714286, "test": 74.85422740524781, "hp": {"k": 75}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 7, "method": "PCA", "classifier": "wncm", "val": 82.14285714285714, "test": 80.61224489795919, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 7, "method": "PCA", "classifier": "wmean", "val": 82.14285714285714, "test": 81.63265306122449, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 7, "method": "PCA", "classifier": "gmean", "val": 16.428571428571427, "test": 15.087463556851313, "hp": {"k": 75}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 7, "method": "KPCA", "classifier": "wnn", "val": 73.21428571428571, "test": 69.67930029154519, "hp": {"m": 5, "k": 75}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 7, "method": "KPCA", "classifier": "wncm", "val": 79.64285714285714, "test": 77.69679300291546, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 7, "method": "KPCA", "classifier": "wmean", "val": 80.0, "test": 78.49854227405247, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 7, "method": "KPCA", "classifier": "gmean", "val": 35.714285714285715, "test": 33.89212827988338, "hp": {"m": 0.5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 8, "method": "PCA", "classifier": "wnn", "val": 72.14285714285714, "test": 74.41690962099126, "hp": {"k": 75}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 8, "method": "PCA", "classifier": "wncm", "val": 77.5, "test": 81.41399416909621, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 8, "method": "PCA", "classifier": "wmean", "val": 78.57142857142857, "test": 82.94460641399417, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 8, "method": "PCA", "classifier": "gmean", "val": 12.5, "test": 14.139941690962099, "hp": {"k": 40}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 8, "method": "KPCA", "classifier": "wnn", "val": 68.21428571428572, "test": 71.93877551020408, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 8, "method": "KPCA", "classifier": "wncm", "val": 75.71428571428571, "test": 79.81049562682216, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 8, "method": "KPCA", "classifier": "wmean", "val": 77.14285714285715, "test": 80.97667638483965, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 8, "method": "KPCA", "classifier": "gmean", "val": 30.0, "test": 34.32944606413994, "hp": {"m": 0.5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 9, "method": "PCA", "classifier": "wnn", "val": 76.42857142857142, "test": 72.15743440233237, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 9, "method": "PCA", "classifier": "wncm", "val": 85.71428571428571, "test": 83.89212827988338, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 9, "method": "PCA", "classifier": "wmean", "val": 86.42857142857143, "test": 84.03790087463557, "hp": {"k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 9, "method": "PCA", "classifier": "gmean", "val": 13.928571428571429, "test": 14.067055393586006, "hp": {"k": 75}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 9, "method": "KPCA", "classifier": "wnn", "val": 71.07142857142857, "test": 69.16909620991254, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 9, "method": "KPCA", "classifier": "wncm", "val": 82.14285714285714, "test": 80.466472303207, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 9, "method": "KPCA", "classifier": "wmean", "val": 83.92857142857143, "test": 80.75801749271136, "hp": {"m": 5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 5, "seed": 9, "method": "KPCA", "classifier": "gmean", "val": 35.714285714285715, "test": 31.41399416909621, "hp": {"m": 0.5, "k": 100}, "n_test": 1372}
+{"dataset": "yaleB", "n_train": 10, "seed": 0, "method": "PCA", "classifier": "wnn", "val": 85.35714285714285, "test": 82.38636363636364, "hp": {"k": 75}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 0, "method": "PCA", "classifier": "wncm", "val": 91.78571428571428, "test": 91.3961038961039, "hp": {"k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 0, "method": "PCA", "classifier": "wmean", "val": 92.85714285714286, "test": 92.53246753246754, "hp": {"k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 0, "method": "PCA", "classifier": "gmean", "val": 13.214285714285715, "test": 10.957792207792208, "hp": {"k": 50}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 0, "method": "KPCA", "classifier": "wnn", "val": 81.78571428571428, "test": 80.76298701298701, "hp": {"m": 5, "k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 0, "method": "KPCA", "classifier": "wncm", "val": 92.5, "test": 90.42207792207793, "hp": {"m": 5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 0, "method": "KPCA", "classifier": "wmean", "val": 93.57142857142857, "test": 91.23376623376623, "hp": {"m": 5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 0, "method": "KPCA", "classifier": "gmean", "val": 40.714285714285715, "test": 49.43181818181818, "hp": {"m": 0.5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 1, "method": "PCA", "classifier": "wnn", "val": 86.78571428571429, "test": 82.71103896103897, "hp": {"k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 1, "method": "PCA", "classifier": "wncm", "val": 91.78571428571428, "test": 91.15259740259741, "hp": {"k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 1, "method": "PCA", "classifier": "wmean", "val": 92.14285714285714, "test": 91.6396103896104, "hp": {"k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 1, "method": "PCA", "classifier": "gmean", "val": 12.5, "test": 12.41883116883117, "hp": {"k": 75}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 1, "method": "KPCA", "classifier": "wnn", "val": 85.35714285714285, "test": 80.03246753246754, "hp": {"m": 5, "k": 100}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 1, "method": "KPCA", "classifier": "wncm", "val": 90.71428571428571, "test": 89.04220779220779, "hp": {"m": 5, "k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 1, "method": "KPCA", "classifier": "wmean", "val": 92.14285714285714, "test": 90.5844155844156, "hp": {"m": 5, "k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 1, "method": "KPCA", "classifier": "gmean", "val": 48.92857142857142, "test": 49.26948051948052, "hp": {"m": 0.5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 2, "method": "PCA", "classifier": "wnn", "val": 86.78571428571429, "test": 83.52272727272727, "hp": {"k": 75}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 2, "method": "PCA", "classifier": "wncm", "val": 92.85714285714286, "test": 91.15259740259741, "hp": {"k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 2, "method": "PCA", "classifier": "wmean", "val": 93.21428571428572, "test": 88.96103896103897, "hp": {"k": 100}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 2, "method": "PCA", "classifier": "gmean", "val": 17.142857142857142, "test": 15.503246753246753, "hp": {"k": 75}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 2, "method": "KPCA", "classifier": "wnn", "val": 82.85714285714286, "test": 82.95454545454545, "hp": {"m": 5, "k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 2, "method": "KPCA", "classifier": "wncm", "val": 91.42857142857143, "test": 90.3409090909091, "hp": {"m": 5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 2, "method": "KPCA", "classifier": "wmean", "val": 91.42857142857143, "test": 90.3409090909091, "hp": {"m": 5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 2, "method": "KPCA", "classifier": "gmean", "val": 47.14285714285714, "test": 46.75324675324675, "hp": {"m": 0.5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 3, "method": "PCA", "classifier": "wnn", "val": 84.28571428571429, "test": 85.71428571428571, "hp": {"k": 100}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 3, "method": "PCA", "classifier": "wncm", "val": 92.85714285714286, "test": 93.66883116883116, "hp": {"k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 3, "method": "PCA", "classifier": "wmean", "val": 93.21428571428572, "test": 93.34415584415584, "hp": {"k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 3, "method": "PCA", "classifier": "gmean", "val": 14.285714285714285, "test": 17.28896103896104, "hp": {"k": 100}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 3, "method": "KPCA", "classifier": "wnn", "val": 83.92857142857143, "test": 84.6590909090909, "hp": {"m": 5, "k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 3, "method": "KPCA", "classifier": "wncm", "val": 91.07142857142857, "test": 91.96428571428571, "hp": {"m": 5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 3, "method": "KPCA", "classifier": "wmean", "val": 91.07142857142857, "test": 92.37012987012987, "hp": {"m": 5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 3, "method": "KPCA", "classifier": "gmean", "val": 45.0, "test": 47.564935064935064, "hp": {"m": 0.5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 4, "method": "PCA", "classifier": "wnn", "val": 85.71428571428571, "test": 84.82142857142857, "hp": {"k": 100}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 4, "method": "PCA", "classifier": "wncm", "val": 92.85714285714286, "test": 92.4512987012987, "hp": {"k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 4, "method": "PCA", "classifier": "wmean", "val": 93.21428571428572, "test": 92.28896103896103, "hp": {"k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 4, "method": "PCA", "classifier": "gmean", "val": 11.071428571428571, "test": 15.665584415584416, "hp": {"k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 4, "method": "KPCA", "classifier": "wnn", "val": 81.78571428571428, "test": 82.06168831168831, "hp": {"m": 5, "k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 4, "method": "KPCA", "classifier": "wncm", "val": 91.78571428571428, "test": 90.17857142857143, "hp": {"m": 5, "k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 4, "method": "KPCA", "classifier": "wmean", "val": 91.78571428571428, "test": 90.3409090909091, "hp": {"m": 5, "k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 4, "method": "KPCA", "classifier": "gmean", "val": 49.28571428571429, "test": 48.37662337662338, "hp": {"m": 0.5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 5, "method": "PCA", "classifier": "wnn", "val": 85.71428571428571, "test": 86.60714285714286, "hp": {"k": 75}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 5, "method": "PCA", "classifier": "wncm", "val": 90.71428571428571, "test": 92.12662337662337, "hp": {"k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 5, "method": "PCA", "classifier": "wmean", "val": 92.14285714285714, "test": 92.37012987012987, "hp": {"k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 5, "method": "PCA", "classifier": "gmean", "val": 21.071428571428573, "test": 19.724025974025974, "hp": {"k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 5, "method": "KPCA", "classifier": "wnn", "val": 84.28571428571429, "test": 84.82142857142857, "hp": {"m": 5, "k": 100}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 5, "method": "KPCA", "classifier": "wncm", "val": 89.64285714285715, "test": 91.15259740259741, "hp": {"m": 5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 5, "method": "KPCA", "classifier": "wmean", "val": 91.07142857142857, "test": 91.6396103896104, "hp": {"m": 5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 5, "method": "KPCA", "classifier": "gmean", "val": 44.285714285714285, "test": 46.75324675324675, "hp": {"m": 0.5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 6, "method": "PCA", "classifier": "wnn", "val": 86.78571428571429, "test": 84.0909090909091, "hp": {"k": 100}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 6, "method": "PCA", "classifier": "wncm", "val": 92.5, "test": 90.25974025974025, "hp": {"k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 6, "method": "PCA", "classifier": "wmean", "val": 93.21428571428572, "test": 90.5844155844156, "hp": {"k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 6, "method": "PCA", "classifier": "gmean", "val": 9.285714285714286, "test": 9.577922077922079, "hp": {"k": 20}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 6, "method": "KPCA", "classifier": "wnn", "val": 85.0, "test": 81.08766233766234, "hp": {"m": 5, "k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 6, "method": "KPCA", "classifier": "wncm", "val": 91.78571428571428, "test": 89.6103896103896, "hp": {"m": 5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 6, "method": "KPCA", "classifier": "wmean", "val": 92.85714285714286, "test": 90.01623376623377, "hp": {"m": 5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 6, "method": "KPCA", "classifier": "gmean", "val": 52.142857142857146, "test": 47.07792207792208, "hp": {"m": 0.5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 7, "method": "PCA", "classifier": "wnn", "val": 83.92857142857143, "test": 85.30844155844156, "hp": {"k": 75}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 7, "method": "PCA", "classifier": "wncm", "val": 93.57142857142857, "test": 92.04545454545455, "hp": {"k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 7, "method": "PCA", "classifier": "wmean", "val": 93.57142857142857, "test": 93.58766233766234, "hp": {"k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 7, "method": "PCA", "classifier": "gmean", "val": 13.214285714285715, "test": 13.311688311688311, "hp": {"k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 7, "method": "KPCA", "classifier": "wnn", "val": 81.78571428571428, "test": 81.0064935064935, "hp": {"m": 5, "k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 7, "method": "KPCA", "classifier": "wncm", "val": 93.92857142857143, "test": 91.47727272727273, "hp": {"m": 5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 7, "method": "KPCA", "classifier": "wmean", "val": 93.57142857142857, "test": 92.04545454545455, "hp": {"m": 5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 7, "method": "KPCA", "classifier": "gmean", "val": 47.5, "test": 45.12987012987013, "hp": {"m": 0.5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 8, "method": "PCA", "classifier": "wnn", "val": 85.0, "test": 84.98376623376623, "hp": {"k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 8, "method": "PCA", "classifier": "wncm", "val": 90.35714285714286, "test": 91.07142857142857, "hp": {"k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 8, "method": "PCA", "classifier": "wmean", "val": 90.71428571428571, "test": 91.3961038961039, "hp": {"k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 8, "method": "PCA", "classifier": "gmean", "val": 16.428571428571427, "test": 16.72077922077922, "hp": {"k": 75}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 8, "method": "KPCA", "classifier": "wnn", "val": 83.57142857142857, "test": 84.3344155844156, "hp": {"m": 5, "k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 8, "method": "KPCA", "classifier": "wncm", "val": 90.0, "test": 90.99025974025975, "hp": {"m": 5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 8, "method": "KPCA", "classifier": "wmean", "val": 90.0, "test": 91.3961038961039, "hp": {"m": 5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 8, "method": "KPCA", "classifier": "gmean", "val": 45.0, "test": 50.649350649350644, "hp": {"m": 0.5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 9, "method": "PCA", "classifier": "wnn", "val": 87.14285714285714, "test": 84.4155844155844, "hp": {"k": 75}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 9, "method": "PCA", "classifier": "wncm", "val": 96.78571428571429, "test": 92.93831168831169, "hp": {"k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 9, "method": "PCA", "classifier": "wmean", "val": 96.78571428571429, "test": 93.01948051948052, "hp": {"k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 9, "method": "PCA", "classifier": "gmean", "val": 12.5, "test": 12.175324675324676, "hp": {"k": 75}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 9, "method": "KPCA", "classifier": "wnn", "val": 85.71428571428571, "test": 82.22402597402598, "hp": {"m": 5, "k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 9, "method": "KPCA", "classifier": "wncm", "val": 95.71428571428572, "test": 91.88311688311688, "hp": {"m": 5, "k": 150}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 9, "method": "KPCA", "classifier": "wmean", "val": 95.71428571428572, "test": 92.20779220779221, "hp": {"m": 5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 10, "seed": 9, "method": "KPCA", "classifier": "gmean", "val": 50.357142857142854, "test": 46.185064935064936, "hp": {"m": 0.5, "k": 200}, "n_test": 1232}
+{"dataset": "yaleB", "n_train": 20, "seed": 0, "method": "PCA", "classifier": "wnn", "val": 88.92857142857142, "test": 91.91176470588235, "hp": {"k": 75}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 0, "method": "PCA", "classifier": "wncm", "val": 95.0, "test": 96.63865546218487, "hp": {"k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 0, "method": "PCA", "classifier": "wmean", "val": 95.71428571428572, "test": 96.84873949579831, "hp": {"k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 0, "method": "PCA", "classifier": "gmean", "val": 17.142857142857142, "test": 15.756302521008402, "hp": {"k": 75}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 0, "method": "KPCA", "classifier": "wnn", "val": 86.78571428571429, "test": 90.65126050420169, "hp": {"m": 5, "k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 0, "method": "KPCA", "classifier": "wncm", "val": 94.64285714285714, "test": 96.84873949579831, "hp": {"m": 5, "k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 0, "method": "KPCA", "classifier": "wmean", "val": 95.0, "test": 96.95378151260505, "hp": {"m": 5, "k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 0, "method": "KPCA", "classifier": "gmean", "val": 58.57142857142858, "test": 59.03361344537815, "hp": {"m": 0.5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 1, "method": "PCA", "classifier": "wnn", "val": 92.85714285714286, "test": 89.49579831932773, "hp": {"k": 100}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 1, "method": "PCA", "classifier": "wncm", "val": 96.78571428571429, "test": 95.16806722689076, "hp": {"k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 1, "method": "PCA", "classifier": "wmean", "val": 97.5, "test": 95.7983193277311, "hp": {"k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 1, "method": "PCA", "classifier": "gmean", "val": 11.785714285714285, "test": 16.281512605042018, "hp": {"k": 75}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 1, "method": "KPCA", "classifier": "wnn", "val": 91.07142857142857, "test": 88.97058823529412, "hp": {"m": 5, "k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 1, "method": "KPCA", "classifier": "wncm", "val": 95.71428571428572, "test": 94.74789915966386, "hp": {"m": 5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 1, "method": "KPCA", "classifier": "wmean", "val": 96.42857142857143, "test": 95.27310924369748, "hp": {"m": 5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 1, "method": "KPCA", "classifier": "gmean", "val": 61.07142857142858, "test": 60.08403361344538, "hp": {"m": 0.5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 2, "method": "PCA", "classifier": "wnn", "val": 91.07142857142857, "test": 91.7016806722689, "hp": {"k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 2, "method": "PCA", "classifier": "wncm", "val": 94.28571428571428, "test": 96.95378151260505, "hp": {"k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 2, "method": "PCA", "classifier": "wmean", "val": 93.92857142857143, "test": 97.26890756302521, "hp": {"k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 2, "method": "PCA", "classifier": "gmean", "val": 13.214285714285715, "test": 16.071428571428573, "hp": {"k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 2, "method": "KPCA", "classifier": "wnn", "val": 87.5, "test": 90.96638655462185, "hp": {"m": 5, "k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 2, "method": "KPCA", "classifier": "wncm", "val": 92.85714285714286, "test": 96.21848739495799, "hp": {"m": 5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 2, "method": "KPCA", "classifier": "wmean", "val": 92.85714285714286, "test": 96.32352941176471, "hp": {"m": 5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 2, "method": "KPCA", "classifier": "gmean", "val": 52.5, "test": 60.1890756302521, "hp": {"m": 0.5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 3, "method": "PCA", "classifier": "wnn", "val": 91.42857142857143, "test": 92.5420168067227, "hp": {"k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 3, "method": "PCA", "classifier": "wncm", "val": 96.78571428571429, "test": 96.84873949579831, "hp": {"k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 3, "method": "PCA", "classifier": "wmean", "val": 97.14285714285714, "test": 97.68907563025209, "hp": {"k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 3, "method": "PCA", "classifier": "gmean", "val": 16.428571428571427, "test": 16.491596638655462, "hp": {"k": 75}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 3, "method": "KPCA", "classifier": "wnn", "val": 90.0, "test": 90.65126050420169, "hp": {"m": 5, "k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 3, "method": "KPCA", "classifier": "wncm", "val": 96.42857142857143, "test": 96.84873949579831, "hp": {"m": 5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 3, "method": "KPCA", "classifier": "wmean", "val": 96.42857142857143, "test": 96.84873949579831, "hp": {"m": 5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 3, "method": "KPCA", "classifier": "gmean", "val": 56.785714285714285, "test": 59.97899159663865, "hp": {"m": 0.5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 4, "method": "PCA", "classifier": "wnn", "val": 93.21428571428572, "test": 89.28571428571429, "hp": {"k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 4, "method": "PCA", "classifier": "wncm", "val": 97.14285714285714, "test": 96.21848739495799, "hp": {"k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 4, "method": "PCA", "classifier": "wmean", "val": 97.5, "test": 97.05882352941177, "hp": {"k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 4, "method": "PCA", "classifier": "gmean", "val": 18.928571428571427, "test": 17.962184873949578, "hp": {"k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 4, "method": "KPCA", "classifier": "wnn", "val": 91.42857142857143, "test": 88.65546218487394, "hp": {"m": 5, "k": 100}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 4, "method": "KPCA", "classifier": "wncm", "val": 97.85714285714285, "test": 95.7983193277311, "hp": {"m": 5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 4, "method": "KPCA", "classifier": "wmean", "val": 97.85714285714285, "test": 95.7983193277311, "hp": {"m": 5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 4, "method": "KPCA", "classifier": "gmean", "val": 59.285714285714285, "test": 56.61764705882353, "hp": {"m": 0.5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 5, "method": "PCA", "classifier": "wnn", "val": 92.5, "test": 92.22689075630252, "hp": {"k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 5, "method": "PCA", "classifier": "wncm", "val": 97.14285714285714, "test": 96.32352941176471, "hp": {"k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 5, "method": "PCA", "classifier": "wmean", "val": 97.14285714285714, "test": 96.21848739495799, "hp": {"k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 5, "method": "PCA", "classifier": "gmean", "val": 19.28571428571429, "test": 13.655462184873949, "hp": {"k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 5, "method": "KPCA", "classifier": "wnn", "val": 91.07142857142857, "test": 91.17647058823529, "hp": {"m": 5, "k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 5, "method": "KPCA", "classifier": "wncm", "val": 97.14285714285714, "test": 96.74369747899159, "hp": {"m": 5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 5, "method": "KPCA", "classifier": "wmean", "val": 97.14285714285714, "test": 96.74369747899159, "hp": {"m": 5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 5, "method": "KPCA", "classifier": "gmean", "val": 53.214285714285715, "test": 56.9327731092437, "hp": {"m": 0.5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 6, "method": "PCA", "classifier": "wnn", "val": 92.14285714285714, "test": 89.70588235294117, "hp": {"k": 100}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 6, "method": "PCA", "classifier": "wncm", "val": 96.07142857142857, "test": 96.00840336134453, "hp": {"k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 6, "method": "PCA", "classifier": "wmean", "val": 96.42857142857143, "test": 95.90336134453781, "hp": {"k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 6, "method": "PCA", "classifier": "gmean", "val": 14.285714285714285, "test": 14.495798319327733, "hp": {"k": 100}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 6, "method": "KPCA", "classifier": "wnn", "val": 91.07142857142857, "test": 87.81512605042016, "hp": {"m": 5, "k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 6, "method": "KPCA", "classifier": "wncm", "val": 95.71428571428572, "test": 94.64285714285714, "hp": {"m": 5, "k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 6, "method": "KPCA", "classifier": "wmean", "val": 96.07142857142857, "test": 95.06302521008404, "hp": {"m": 5, "k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 6, "method": "KPCA", "classifier": "gmean", "val": 54.64285714285714, "test": 54.621848739495796, "hp": {"m": 0.5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 7, "method": "PCA", "classifier": "wnn", "val": 94.28571428571428, "test": 90.33613445378151, "hp": {"k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 7, "method": "PCA", "classifier": "wncm", "val": 97.5, "test": 97.47899159663865, "hp": {"k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 7, "method": "PCA", "classifier": "wmean", "val": 97.5, "test": 97.26890756302521, "hp": {"k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 7, "method": "PCA", "classifier": "gmean", "val": 17.857142857142858, "test": 16.701680672268907, "hp": {"k": 75}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 7, "method": "KPCA", "classifier": "wnn", "val": 93.92857142857143, "test": 88.13025210084034, "hp": {"m": 5, "k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 7, "method": "KPCA", "classifier": "wncm", "val": 96.78571428571429, "test": 96.74369747899159, "hp": {"m": 5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 7, "method": "KPCA", "classifier": "wmean", "val": 96.78571428571429, "test": 96.11344537815127, "hp": {"m": 5, "k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 7, "method": "KPCA", "classifier": "gmean", "val": 56.42857142857143, "test": 56.61764705882353, "hp": {"m": 0.5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 8, "method": "PCA", "classifier": "wnn", "val": 92.14285714285714, "test": 91.49159663865547, "hp": {"k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 8, "method": "PCA", "classifier": "wncm", "val": 96.42857142857143, "test": 96.84873949579831, "hp": {"k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 8, "method": "PCA", "classifier": "wmean", "val": 97.14285714285714, "test": 96.84873949579831, "hp": {"k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 8, "method": "PCA", "classifier": "gmean", "val": 18.571428571428573, "test": 15.756302521008402, "hp": {"k": 75}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 8, "method": "KPCA", "classifier": "wnn", "val": 91.42857142857143, "test": 90.65126050420169, "hp": {"m": 5, "k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 8, "method": "KPCA", "classifier": "wncm", "val": 96.78571428571429, "test": 96.21848739495799, "hp": {"m": 5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 8, "method": "KPCA", "classifier": "wmean", "val": 96.78571428571429, "test": 96.32352941176471, "hp": {"m": 5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 8, "method": "KPCA", "classifier": "gmean", "val": 57.85714285714286, "test": 57.56302521008403, "hp": {"m": 0.5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 9, "method": "PCA", "classifier": "wnn", "val": 92.14285714285714, "test": 91.17647058823529, "hp": {"k": 100}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 9, "method": "PCA", "classifier": "wncm", "val": 95.71428571428572, "test": 96.53361344537815, "hp": {"k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 9, "method": "PCA", "classifier": "wmean", "val": 95.71428571428572, "test": 96.84873949579831, "hp": {"k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 9, "method": "PCA", "classifier": "gmean", "val": 17.5, "test": 15.861344537815125, "hp": {"k": 75}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 9, "method": "KPCA", "classifier": "wnn", "val": 90.35714285714286, "test": 89.28571428571429, "hp": {"m": 5, "k": 150}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 9, "method": "KPCA", "classifier": "wncm", "val": 95.0, "test": 95.48319327731093, "hp": {"m": 5, "k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 9, "method": "KPCA", "classifier": "wmean", "val": 95.0, "test": 95.7983193277311, "hp": {"m": 5, "k": 200}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 20, "seed": 9, "method": "KPCA", "classifier": "gmean", "val": 54.64285714285714, "test": 60.81932773109243, "hp": {"m": 0.5, "k": 300}, "n_test": 952}
+{"dataset": "yaleB", "n_train": 30, "seed": 0, "method": "PCA", "classifier": "wnn", "val": 95.71428571428572, "test": 93.75, "hp": {"k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 0, "method": "PCA", "classifier": "wncm", "val": 98.92857142857143, "test": 97.91666666666666, "hp": {"k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 0, "method": "PCA", "classifier": "wmean", "val": 98.92857142857143, "test": 97.76785714285714, "hp": {"k": 150}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 0, "method": "PCA", "classifier": "gmean", "val": 12.857142857142856, "test": 12.351190476190476, "hp": {"k": 30}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 0, "method": "KPCA", "classifier": "wnn", "val": 95.0, "test": 92.11309523809523, "hp": {"m": 5, "k": 100}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 0, "method": "KPCA", "classifier": "wncm", "val": 98.92857142857143, "test": 98.21428571428571, "hp": {"m": 5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 0, "method": "KPCA", "classifier": "wmean", "val": 98.57142857142858, "test": 98.06547619047619, "hp": {"m": 5, "k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 0, "method": "KPCA", "classifier": "gmean", "val": 62.5, "test": 61.011904761904766, "hp": {"m": 0.5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 1, "method": "PCA", "classifier": "wnn", "val": 93.57142857142857, "test": 92.11309523809523, "hp": {"k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 1, "method": "PCA", "classifier": "wncm", "val": 97.14285714285714, "test": 98.06547619047619, "hp": {"k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 1, "method": "PCA", "classifier": "wmean", "val": 97.5, "test": 98.21428571428571, "hp": {"k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 1, "method": "PCA", "classifier": "gmean", "val": 19.28571428571429, "test": 20.982142857142858, "hp": {"k": 75}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 1, "method": "KPCA", "classifier": "wnn", "val": 92.14285714285714, "test": 92.26190476190477, "hp": {"m": 5, "k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 1, "method": "KPCA", "classifier": "wncm", "val": 96.42857142857143, "test": 97.91666666666666, "hp": {"m": 5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 1, "method": "KPCA", "classifier": "wmean", "val": 96.78571428571429, "test": 97.47023809523809, "hp": {"m": 5, "k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 1, "method": "KPCA", "classifier": "gmean", "val": 62.857142857142854, "test": 62.797619047619044, "hp": {"m": 0.5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 2, "method": "PCA", "classifier": "wnn", "val": 93.92857142857143, "test": 93.75, "hp": {"k": 150}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 2, "method": "PCA", "classifier": "wncm", "val": 98.57142857142858, "test": 98.51190476190477, "hp": {"k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 2, "method": "PCA", "classifier": "wmean", "val": 98.57142857142858, "test": 98.80952380952381, "hp": {"k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 2, "method": "PCA", "classifier": "gmean", "val": 16.785714285714285, "test": 15.178571428571427, "hp": {"k": 50}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 2, "method": "KPCA", "classifier": "wnn", "val": 92.85714285714286, "test": 93.45238095238095, "hp": {"m": 5, "k": 150}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 2, "method": "KPCA", "classifier": "wncm", "val": 97.5, "test": 97.91666666666666, "hp": {"m": 5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 2, "method": "KPCA", "classifier": "wmean", "val": 97.5, "test": 97.47023809523809, "hp": {"m": 5, "k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 2, "method": "KPCA", "classifier": "gmean", "val": 64.28571428571429, "test": 61.30952380952381, "hp": {"m": 1, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 3, "method": "PCA", "classifier": "wnn", "val": 94.64285714285714, "test": 94.64285714285714, "hp": {"k": 150}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 3, "method": "PCA", "classifier": "wncm", "val": 97.85714285714285, "test": 98.66071428571429, "hp": {"k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 3, "method": "PCA", "classifier": "wmean", "val": 98.21428571428571, "test": 98.80952380952381, "hp": {"k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 3, "method": "PCA", "classifier": "gmean", "val": 16.428571428571427, "test": 14.732142857142858, "hp": {"k": 100}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 3, "method": "KPCA", "classifier": "wnn", "val": 92.5, "test": 93.60119047619048, "hp": {"m": 5, "k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 3, "method": "KPCA", "classifier": "wncm", "val": 97.14285714285714, "test": 98.66071428571429, "hp": {"m": 5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 3, "method": "KPCA", "classifier": "wmean", "val": 97.14285714285714, "test": 97.76785714285714, "hp": {"m": 5, "k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 3, "method": "KPCA", "classifier": "gmean", "val": 60.71428571428571, "test": 59.672619047619044, "hp": {"m": 1, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 4, "method": "PCA", "classifier": "wnn", "val": 93.21428571428572, "test": 94.34523809523809, "hp": {"k": 100}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 4, "method": "PCA", "classifier": "wncm", "val": 98.21428571428571, "test": 97.61904761904762, "hp": {"k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 4, "method": "PCA", "classifier": "wmean", "val": 98.57142857142858, "test": 97.91666666666666, "hp": {"k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 4, "method": "PCA", "classifier": "gmean", "val": 19.28571428571429, "test": 18.303571428571427, "hp": {"k": 100}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 4, "method": "KPCA", "classifier": "wnn", "val": 91.07142857142857, "test": 93.75, "hp": {"m": 5, "k": 150}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 4, "method": "KPCA", "classifier": "wncm", "val": 97.85714285714285, "test": 97.61904761904762, "hp": {"m": 5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 4, "method": "KPCA", "classifier": "wmean", "val": 97.85714285714285, "test": 98.06547619047619, "hp": {"m": 5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 4, "method": "KPCA", "classifier": "gmean", "val": 62.142857142857146, "test": 60.863095238095234, "hp": {"m": 1, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 5, "method": "PCA", "classifier": "wnn", "val": 95.0, "test": 94.19642857142857, "hp": {"k": 100}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 5, "method": "PCA", "classifier": "wncm", "val": 96.42857142857143, "test": 96.72619047619048, "hp": {"k": 150}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 5, "method": "PCA", "classifier": "wmean", "val": 96.07142857142857, "test": 98.06547619047619, "hp": {"k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 5, "method": "PCA", "classifier": "gmean", "val": 11.785714285714285, "test": 13.244047619047619, "hp": {"k": 100}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 5, "method": "KPCA", "classifier": "wnn", "val": 93.92857142857143, "test": 92.85714285714286, "hp": {"m": 5, "k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 5, "method": "KPCA", "classifier": "wncm", "val": 95.71428571428572, "test": 98.51190476190477, "hp": {"m": 5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 5, "method": "KPCA", "classifier": "wmean", "val": 95.71428571428572, "test": 98.51190476190477, "hp": {"m": 5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 5, "method": "KPCA", "classifier": "gmean", "val": 65.0, "test": 58.92857142857143, "hp": {"m": 0.5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 6, "method": "PCA", "classifier": "wnn", "val": 91.78571428571428, "test": 94.49404761904762, "hp": {"k": 150}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 6, "method": "PCA", "classifier": "wncm", "val": 96.07142857142857, "test": 98.21428571428571, "hp": {"k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 6, "method": "PCA", "classifier": "wmean", "val": 96.42857142857143, "test": 98.80952380952381, "hp": {"k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 6, "method": "PCA", "classifier": "gmean", "val": 12.142857142857142, "test": 10.714285714285714, "hp": {"k": 50}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 6, "method": "KPCA", "classifier": "wnn", "val": 90.35714285714286, "test": 93.15476190476191, "hp": {"m": 5, "k": 150}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 6, "method": "KPCA", "classifier": "wncm", "val": 96.42857142857143, "test": 97.91666666666666, "hp": {"m": 5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 6, "method": "KPCA", "classifier": "wmean", "val": 96.42857142857143, "test": 98.06547619047619, "hp": {"m": 5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 6, "method": "KPCA", "classifier": "gmean", "val": 58.214285714285715, "test": 64.43452380952381, "hp": {"m": 0.5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 7, "method": "PCA", "classifier": "wnn", "val": 93.21428571428572, "test": 92.11309523809523, "hp": {"k": 100}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 7, "method": "PCA", "classifier": "wncm", "val": 99.28571428571429, "test": 97.91666666666666, "hp": {"k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 7, "method": "PCA", "classifier": "wmean", "val": 99.28571428571429, "test": 97.91666666666666, "hp": {"k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 7, "method": "PCA", "classifier": "gmean", "val": 18.571428571428573, "test": 16.517857142857142, "hp": {"k": 50}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 7, "method": "KPCA", "classifier": "wnn", "val": 93.21428571428572, "test": 90.47619047619048, "hp": {"m": 5, "k": 150}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 7, "method": "KPCA", "classifier": "wncm", "val": 97.85714285714285, "test": 97.02380952380952, "hp": {"m": 5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 7, "method": "KPCA", "classifier": "wmean", "val": 98.57142857142858, "test": 97.32142857142857, "hp": {"m": 5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 7, "method": "KPCA", "classifier": "gmean", "val": 55.714285714285715, "test": 54.31547619047619, "hp": {"m": 1, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 8, "method": "PCA", "classifier": "wnn", "val": 96.07142857142857, "test": 91.96428571428571, "hp": {"k": 150}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 8, "method": "PCA", "classifier": "wncm", "val": 100.0, "test": 96.57738095238095, "hp": {"k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 8, "method": "PCA", "classifier": "wmean", "val": 100.0, "test": 96.875, "hp": {"k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 8, "method": "PCA", "classifier": "gmean", "val": 14.285714285714285, "test": 14.583333333333334, "hp": {"k": 75}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 8, "method": "KPCA", "classifier": "wnn", "val": 96.78571428571429, "test": 90.92261904761905, "hp": {"m": 5, "k": 150}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 8, "method": "KPCA", "classifier": "wncm", "val": 99.28571428571429, "test": 96.72619047619048, "hp": {"m": 5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 8, "method": "KPCA", "classifier": "wmean", "val": 99.64285714285714, "test": 96.27976190476191, "hp": {"m": 5, "k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 8, "method": "KPCA", "classifier": "gmean", "val": 63.57142857142857, "test": 61.904761904761905, "hp": {"m": 0.5, "k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 9, "method": "PCA", "classifier": "wnn", "val": 95.0, "test": 93.75, "hp": {"k": 150}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 9, "method": "PCA", "classifier": "wncm", "val": 99.28571428571429, "test": 98.06547619047619, "hp": {"k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 9, "method": "PCA", "classifier": "wmean", "val": 99.64285714285714, "test": 98.21428571428571, "hp": {"k": 300}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 9, "method": "PCA", "classifier": "gmean", "val": 16.785714285714285, "test": 16.36904761904762, "hp": {"k": 75}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 9, "method": "KPCA", "classifier": "wnn", "val": 93.92857142857143, "test": 92.26190476190477, "hp": {"m": 5, "k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 9, "method": "KPCA", "classifier": "wncm", "val": 97.85714285714285, "test": 96.875, "hp": {"m": 5, "k": 200}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 9, "method": "KPCA", "classifier": "wmean", "val": 97.85714285714285, "test": 95.98214285714286, "hp": {"m": 5, "k": 150}, "n_test": 672}
+{"dataset": "yaleB", "n_train": 30, "seed": 9, "method": "KPCA", "classifier": "gmean", "val": 63.57142857142857, "test": 62.648809523809526, "hp": {"m": 0.5, "k": 300}, "n_test": 672}

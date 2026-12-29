@@ -76,7 +76,7 @@ Every number so far, in Part 3 and above, ends the same way: project the test fa
 
 * **1-NN, whitened + cosine:** divide every coordinate by its standard deviation on the training set, then take the nearest training image by cosine similarity.
 * **Nearest class mean:** the nearest per-person mean, Euclidean.
-* **Linear SVM:** one-vs-rest, with its regularisation $C$ chosen on validation.
+* **Linear SVM:** one-vs-rest, with its regularisation $C$ chosen on validation. Why it wins is the subject of [the next section](#why-does-the-linear-svm-win).
 * **SRC** (sparse representation classification; Wright et al., 2009): write the test face $b$ as a sparse combination of all training faces $A$, $\min_x \tfrac12\lVert b-Ax\rVert^2+\alpha\lVert x\rVert_1$, and pick the person whose own coefficients reconstruct it with the smallest residual.
 
 The three most instructive classifiers per feature method; bold is the best in each column (all five classifiers are in the figure, and in [Section 4.7 of the report](../REPORT.md#47-does-the-classifier-matter)):
@@ -112,9 +112,67 @@ On Extended Yale B the nuisance is lighting, and it sits in a few high-variance 
 
 **The kernel still does not help.** With every classifier except nearest class mean, KPCA is 0.1 to 4.4 points below PCA, and KPCA + LDA 0 to 3.1 points below PCA + LDA. A better classifier does not uncover a nonlinear advantage.
 
-**The best pipeline** is PCA + LDA followed by a linear SVM: 96.1% on Yale Faces and 82–98% on Extended Yale B, against 91.0% and 75–97% for Fisherfaces with 1-NN. It beats Fisherfaces + 1-NN in 17 of 20 Yale splits (2 ties) and in all 40 Extended Yale B splits. The other two classifiers are less useful. SRC catches up with whitening from 20 training images per person on, but falls behind with 5 (72.4% vs 82.0% on PCA): a face under a new light can only be assembled from enough images of the same person under other lights. Nearest class mean does as well as 1-NN after LDA but fails on PCA features (17–25% on Extended Yale B), most likely because each person's mean averages whichever lights happened to be drawn for that person, so the means differ mainly in lighting.
+**The best pipeline** is PCA + LDA followed by a linear SVM: 96.1% on Yale Faces and 82–98% on Extended Yale B, against 91.0% and 75–97% for Fisherfaces with 1-NN. It beats Fisherfaces + 1-NN in 17 of 20 Yale splits (2 ties) and in all 40 Extended Yale B splits. The other two classifiers are less useful. SRC catches up with whitening from 20 training images per person on, but falls behind with 5 (72.4% vs 82.0% on PCA): a face under a new light can only be assembled from enough images of the same person under other lights. Nearest class mean does as well as 1-NN after LDA but fails on PCA features (17–25% on Extended Yale B): each person's training images get their own random lights, so without whitening the distances between people's means are dominated by lighting. After whitening it becomes one of the best rules, as the next section shows.
 
 **A pretrained network as a yardstick.** FaceNet (Schroff et al., 2015), an Inception-ResNet trained on VGGFace2, about 3.3 million web photos of 9,000 people (Cao et al., 2018), turns the same crops into fixed 512-dimensional embeddings, with no fine-tuning. It recognises every Yale test face (100% in all 20 splits) but reaches only 80–88% on Extended Yale B. From 10 training images per person on, every linear pipeline above that whitens or uses an SVM beats it (at 20 images with the SVM: 86.1% against 96–97%). Its curve is nearly flat, because the embedding is fixed and more training images barely help, and extreme side lighting is probably rare among web photos. The comparison is not entirely fair to it: grey images, a simple detector crop instead of landmark alignment, no fine-tuning.
+
+## Why does the linear SVM win?
+
+The textbook explanation of an SVM is its margin: of all the hyperplanes that separate one person from everyone else, it picks the one farthest from the training faces. On these faces that is not what happens. Look at the settings validation chose for the SVM on PCA features: whitened features in 58 of the 60 splits, and in 44 of them $C=10^{-4}$, the smallest cost in the grid. With such a small $C$ the margin plays no role, and the SVM turns into something much simpler.
+
+**A tiny $C$ turns the SVM into a class-mean template.** scikit-learn's `LinearSVC` (built on LIBLINEAR) treats the intercept $b$ as one more weight, on a constant feature, so it is regularised too. For person $c$ the one-vs-rest SVM solves
+
+$$\min_{w,b}\ \tfrac12\bigl(\lVert w\rVert^2+b^2\bigr)+C\sum_i\max\bigl(0,\ 1-y_i(w^Tx_i+b)\bigr),\qquad y_i=+1\text{ for person }c,\ -1\text{ otherwise},$$
+
+and its dual gives $w=\sum_i\alpha_iy_ix_i$ and $b=\sum_i\alpha_iy_i$ with $0\le\alpha_i\le C$, where $\alpha_i=C$ for every training image inside the margin. When $C$ is tiny, $w$ and $b$ are tiny, so *every* training image is inside the margin and every $\alpha_i=C$. Whitened features have mean zero, so the images of everyone else sum to $-n_c\bar x_c$, where $\bar x_c$ is the mean of person $c$'s $n_c$ whitened training faces:
+
+$$w_c=C\Bigl(\sum_{i\in c}x_i-\sum_{i\notin c}x_i\Bigr)=2Cn_c\,\bar x_c,\qquad b_c=C\,(2n_c-N).$$
+
+With equally many training images per person, the factor $2Cn_c$ and the intercept are the same for everyone, and the SVM's decision becomes
+
+$$\hat c(x)=\arg\max_c\ \bar x_c^{\,T}x:$$
+
+correlate the whitened test face with each person's average whitened face. No margin, no support vectors, no optimisation. `LinearSVC`'s default squared hinge loss has the same limit, and [Hastie et al. (2004)](https://jmlr.org/papers/v5/hastie04a.html), Section 3.1, show the same start of the SVM's regularisation path for two balanced classes.
+
+The data agree exactly. PCA features, whitened, $k$ fixed at the value validation chose most often (30 for Yale Faces, 200 for Extended Yale B with 20 training images per person), same splits as before:
+
+| SVM cost $C$ | Yale Faces: accuracy | same prediction as the template | Ext. Yale B (20): accuracy | same prediction as the template |
+|---|---|---|---|---|
+| $10^{-6}$ to $10^{-3}$ | 95.2% | 100% | 96.6% | 100% |
+| $10^{-2}$ | 95.2% | 100% | 96.6% | 99.5% |
+| $10^{-1}$ | 94.8% | 96.8% | 96.0% | 97.3% |
+| $1$ | 91.9% | 93.7% | 94.1% | 94.8% |
+| class-mean template | 95.2% | – | 96.6% | – |
+
+Up to $C=10^{-3}$ every training image lies inside the margin, every weight vector $w_c$ points along $\bar x_c$ (cosine 1.000 to three decimals), and the SVM predicts the template's answer for every test face. Only from about $C=0.1$ on do training images leave the margin, so that the boundary is set by the rest, the support vectors (at $C=1$, about a third of the training images). Only then does the margin shape the boundary, and accuracy goes *down*. With 5 to 30 images per person, the few most extreme images, such as the ones under the harshest light, are a poor basis for the boundary. Hastie et al. report the same in a simulation with more dimensions than training points: "the most regularized models do the best here, not the maximal margin classifier." Over the full protocol, with every hyper-parameter chosen on validation, the template matches the tuned SVM: on average 0.0 to 0.6 points better on PCA features and within 0.1 points on KPCA features.
+
+**Why the template works: whitening and averaging.** It combines two ingredients, and each fixes one failure seen above (PCA features, full protocol):
+
+| | Yale Faces (5 train / subject) | Ext. Yale B (5) | (10) | (20) | (30) |
+|---|---|---|---|---|---|
+| 1-NN (nearest single image) | 74.4% | 37.4% | 51.9% | 65.8% | 72.6% |
+| class-mean template, not whitened | 68.4% | 12.1% | 14.3% | 15.9% | 15.3% |
+| 1-NN, whitened | 75.9% | 74.4% | 84.5% | 91.0% | 93.5% |
+| **class-mean template, whitened** | **95.9%** | **83.0%** | **92.0%** | **96.8%** | **98.1%** |
+| linear SVM, $C$ chosen on validation | 95.3% | 82.9% | 92.0% | 96.6% | 98.1% |
+
+* **Whitening** is what matters on Extended Yale B. Without it, people's average faces differ mainly in lighting, because each person's training images were drawn under different lights, and the template collapses to 12–16%.
+* **Averaging** is what matters on Yale Faces. Whitening alone leaves 1-NN at 75.9%; matching against each person's average of 5 images (different expressions, glasses, lights) gives 95.9%. On Extended Yale B averaging adds another 5–9 points on top of whitening.
+
+**In linear-algebra terms, the template weights every component by its Fisher ratio.** In whitened coordinates each component has variance 1, and the share of component $j$ in the template's scores (how much it moves them, summed over people) is
+
+$$\text{share}_j=\frac{\sum_c\bar x_{cj}^2}{\sum_{c,l}\bar x_{cl}^2}=\frac{r_j}{\sum_l r_l},\qquad r_j=\frac{\text{between-person variance of component }j}{\text{total variance of component }j}.$$
+
+That is a per-component version of the ratio LDA maximises (between over total variance ranks directions the same way as between over within), and averaging is what computes it. In a component that varies only within each person, every person's average is close to zero and the component drops out; in a component that tells people apart, the averages differ and the component counts. The top row of the figure shows where each rule puts its weight:
+
+![Where each rule looks, and the SVM against C](../figures/face_why_svm.png)
+
+* On Extended Yale B, Euclidean 1-NN puts 72% of its decision on components 1–3, the lighting. Their ratios are $r_1, r_2, r_3=0.05, 0.12, 0.16$ (component 1 varies 95% within each person), so the SVM gives them 1.3%. Beyond that, it moves weight from the noisy tail (components 51–200 carry 75% of the whitened rule's decision but 41% of the SVM's) to the identity components in between. Its curve is close to LDA's.
+* On Yale Faces the leading components carry identity ($r=0.53, 0.70, 0.41$), and the SVM keeps more weight on its first 10 components than whitening does (50% vs 33%).
+
+So the SVM, LDA and the template do the same job in different ways: weight each direction by how well it separates people. LDA rotates to the best directions by solving $S_Bw=\lambda S_Ww$. The template keeps the PCA directions and weights each by its own ratio, which needs nothing but class means.
+
+**The practical lesson.** On these features you do not need an SVM to get SVM accuracy: whiten, average each person's training faces, and pick the person whose average correlates best with the test face. That is one matrix product, with no hyper-parameter besides $k$. The nearest whitened class mean, which compares distances instead of correlations, is within a point of both the template and the SVM. That SVMs beat Eigenfaces with nearest neighbour is an old observation ([Phillips, 1998](https://papers.nips.cc/paper/1609-support-vector-machines-applied-to-face-recognition), on FERET: 77–78% against 54% identification, with an SVM trained on differences between pairs of faces); on these data the reason turns out to be simple.
 
 ## Limits
 

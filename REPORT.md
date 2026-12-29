@@ -1,13 +1,13 @@
 # PCA, Kernel PCA and LDA for Face Recognition
 
-*A lesson on linear algebra in machine learning. Code: [`01_pca_vs_kpca_synthetic.ipynb`](01_pca_vs_kpca_synthetic.ipynb) (Part 1) and [`02_face_recognition.ipynb`](02_face_recognition.ipynb) (Part 2); the classifier comparison of Section 4.7 is in [`experiments/`](experiments/). A four-part blog version is in [`blog/`](blog/).*
+*A lesson on linear algebra in machine learning. Code: [`01_pca_vs_kpca_synthetic.ipynb`](01_pca_vs_kpca_synthetic.ipynb) (Part 1) and [`02_face_recognition.ipynb`](02_face_recognition.ipynb) (Part 2); the classifier comparison of Sections 4.7–4.8 is in [`experiments/`](experiments/). A four-part blog version is in [`blog/`](blog/).*
 
 ## Summary
 
 * **PCA and Kernel PCA are the same eigenvalue problem on different matrices** — the covariance (or Gram) matrix versus a centred kernel matrix. With the right kernel, one KPCA component separates nonlinear toy data that defeats every linear projection (rings: 66% → 91%; XOR: 47% → 100%, 1-NN on one component).
 * **On faces, Gaussian KPCA does not beat PCA.** With every hyper-parameter chosen on a validation split, the two are within 1 point everywhere with 1-NN, and KPCA is never better than PCA with the whitened-cosine, SVM or SRC classifiers of Section 4.7. The kernel width that validation prefers makes the centred kernel matrix a 0.995-correlated copy of the linear one; narrower kernels are worse.
 * **With a 1-NN (Euclidean) classifier, LDA (Fisherfaces) is the big improvement:** 74% → 91% on Yale Faces and 37–73% → 75–97% on Extended Yale B, depending on training size. PCA's leading components encode lighting and dominate Euclidean distance; LDA uses the labels to keep identity and suppress lighting.
-* **The final classifier matters as much as the projection (Section 4.7).** Whitening the PCA features and comparing by cosine, or a linear SVM, lifts PCA on Extended Yale B from 37–73% to 82–98% and leaves LDA less than 2 points ahead; on Yale Faces a linear SVM does the same (PCA 95.3% vs PCA + LDA 96.1%). The best results rise to 96.1% on Yale Faces and 83.5–98.3% on Extended Yale B. A pretrained FaceNet reaches 100% on Yale Faces but only 80–88% under Extended Yale B's extreme lighting.
+* **The final classifier matters as much as the projection (Section 4.7).** Whitening the PCA features and comparing by cosine, or a linear SVM, lifts PCA on Extended Yale B from 37–73% to 82–98% and leaves LDA less than 2 points ahead; on Yale Faces a linear SVM does the same (PCA 95.3% vs PCA + LDA 96.1%). The best results rise to 96.1% on Yale Faces and 83.5–98.3% on Extended Yale B. The SVM's advantage is not its margin: at the small cost $C$ that validation picks, it is exactly a class-mean template, correlating the whitened face with each subject's mean whitened face (Section 4.8). A pretrained FaceNet reaches 100% on Yale Faces but only 80–88% under Extended Yale B's extreme lighting.
 * **A data audit changed the earlier conclusions.** The Extended Yale B copy in this repository holds full frames whose backgrounds differ per subject: two 20-pixel background strips identify the subject 100% of the time. All face experiments now use face crops.
 
 ## 1 Questions
@@ -193,11 +193,54 @@ On Extended Yale B the nuisance is lighting, and it sits in a few high-variance 
 
 * *Linear SVM* is best or tied best (to one decimal) in 27 of the 30 (feature method, column) cells, including `PCA w/o top 3`, and never more than 0.4 points behind: the safest default.
 * *1-NN with whitening + cosine* has nothing to train and stays within 3 points of the SVM on Extended Yale B (with PCA + LDA it is sometimes ahead). For Eigenfaces it is the cheapest large improvement.
-* *Nearest class mean* matches 1-NN after LDA (−1.1 to +1.0 points) but fails on PCA features of Extended Yale B (17–25%). Most likely because each subject's mean averages the 5–30 lighting conditions that happened to be drawn for that subject, so the means differ mainly in lighting — in exactly the high-variance components.
+* *Nearest class mean* matches 1-NN after LDA (−1.1 to +1.0 points) but fails on PCA features of Extended Yale B (17–25%): each subject's 5–30 training images were drawn under different lights, so without whitening the subject means differ mainly in lighting. After whitening it is within a point of the SVM (4.8).
 * *SRC* gains about as much as whitening with 20 or more training images per subject, but less with 5 (PCA: 72.4% vs 82.0%): a face under a new light can only be assembled from enough images of the same person under other lights. It is also the slowest: on one Extended Yale B split with 30 training images per subject, choosing its hyper-parameters took 174 s, the SVM's 114 s, and the three nearest-neighbour rules together under 1 s. SRC is solved approximately with FISTA (Beck & Teboulle, 2009), 150 iterations per α, warm-started; 500 iterations change validation accuracy by 0–3 points in either direction.
-* $C$ and α were often chosen at the small end of their grids; smaller values ($C=10^{-5}$, $\alpha=10^{-4}$) change validation accuracy by less than 1 point.
+* $C$ and α were often chosen at the small end of their grids; smaller values ($C=10^{-5}$, $\alpha=10^{-4}$) change validation accuracy by less than 1 point. For the SVM this is no accident: below about $C=10^{-3}$ its predictions no longer change at all (4.8).
 
 **A pretrained network is not automatically better here.** FaceNet embeddings recognise every Yale test face with every classifier (20 of 20 splits), but reach only 80–88% on Extended Yale B. From 10 training images per subject on, every PCA, KPCA or LDA pipeline above that uses whitening or an SVM beats it (at 20: 86.1% vs 96.2–97.0% with the SVM). Its curve is nearly flat (1-NN: 80.4% → 86.3% from 5 to 30 images): the embedding is fixed, so more training images barely help, and extreme side lighting is probably rare in the web photos it was trained on. With 5 images per subject it beats Section 4.4's PCA + LDA (80.4% vs 74.8%) but not the best linear pipeline here (83.5%). Relative to 1-NN the classifier changes FaceNet by at most 2.3 points. Caveats: grey images, a Haar-box crop instead of landmark alignment, no fine-tuning.
+
+### 4.8 Why the linear SVM wins
+
+The linear SVM of 4.7 is not winning by its margin. On PCA features validation chose whitened features in 58 of 60 splits, $C\le10^{-3}$ in 44 and $C\le10^{-2}$ in 52 (KPCA: 55, 39, 47); at those values the SVM reduces exactly to a much simpler rule. [`experiments/why_svm.py`](experiments/why_svm.py) tests this; all tables are in [`experiments/results/why_svm.md`](experiments/results/why_svm.md).
+
+**The small-C limit.** `LinearSVC` (LIBLINEAR) regularises the intercept as one more weight, $\min\tfrac12(\lVert w\rVert^2+b^2)+C\sum_i\max(0,1-y_i(w^Tx_i+b))$, so its dual is $w=\sum_i\alpha_iy_ix_i$, $b=\sum_i\alpha_iy_i$, $0\le\alpha_i\le C$, with $\alpha_i=C$ for every point inside the margin. For small enough $C$ every training image is inside the margin, so for the one-vs-rest problem of subject $c$, with whitened (zero-mean) features and $\bar x_c$ the subject's mean,
+
+$$w_c=C\Bigl(\sum_{i\in c}x_i-\sum_{i\notin c}x_i\Bigr)=2Cn_c\,\bar x_c,\qquad b_c=C(2n_c-N).$$
+
+With equally many training images per subject the decision is $\arg\max_c\bar x_c^{\,T}x$: correlation with each subject's mean whitened face, a **class-mean template**. The squared hinge loss (the `LinearSVC` default) has the same limit; Hastie et al. (2004, Section 3.1) describe the same start of the regularisation path for two balanced classes.
+
+**It is exact on these data.** PCA, whitened, $k$ fixed at the value validation chose most often for the SVM, test accuracy, mean over the same splits:
+
+| $C$ | Yale Faces (k = 30) | same prediction as template | training images inside the margin | Ext. Yale B, 20 train (k = 200) | same prediction as template | training images inside the margin |
+|---|---|---|---|---|---|---|
+| $10^{-6}$ – $10^{-3}$ | 95.2 | 100% | 100% | 96.6 | 100% | 100% |
+| $10^{-2}$ | 95.2 | 100% | 100% | 96.6 | 99.5% | 87% |
+| $10^{-1}$ | 94.8 | 96.8% | 69% | 96.0 | 97.3% | 41% |
+| $1$ | 91.9 | 93.7% | 41% | 94.1 | 94.8% | 33% |
+| template | 95.2 | – | – | 96.6 | – | – |
+
+Up to $C=10^{-3}$ the cosine between $w_c$ and $\bar x_c$ is 1.000. Once images leave the margin and support vectors start to define the boundary, accuracy drops: with 5–30 images per subject, the most extreme images are a poor basis for it. Hastie et al. observe the same in a simulation with more dimensions than samples ("the most regularized models do the best here, not the maximal margin classifier").
+
+**Two ingredients.** The template whitens and it averages. Test accuracy (%), full protocol of 4.4 with validation:
+
+| Features | Classifier | Yale Faces (5 train) | Ext. Yale B (5) | (10) | (20) | (30) |
+|---|---|---|---|---|---|---|
+| PCA | 1-NN, Euclidean | 74.4 ± 5.3 | 37.4 ± 1.8 | 51.9 ± 1.7 | 65.8 ± 1.4 | 72.6 ± 1.5 |
+|  | Class-mean template, not whitened | 68.4 ± 6.5 | 12.1 ± 1.8 | 14.3 ± 3.0 | 15.9 ± 1.1 | 15.3 ± 2.8 |
+|  | 1-NN, whitened (Euclidean) | 75.9 ± 8.1 | 74.4 ± 2.1 | 84.5 ± 1.3 | 91.0 ± 1.1 | 93.5 ± 1.0 |
+|  | Nearest class mean, whitened | 95.1 ± 2.9 | 82.4 ± 2.1 | 91.8 ± 1.0 | 96.5 ± 0.6 | 97.8 ± 0.7 |
+|  | **Class-mean template, whitened** | **95.9 ± 2.1** | **83.0 ± 1.8** | **92.0 ± 1.3** | **96.8 ± 0.6** | **98.1 ± 0.6** |
+|  | Linear SVM (4.7) | 95.3 ± 2.5 | 82.9 ± 2.1 | 92.0 ± 1.3 | 96.6 ± 0.6 | 98.1 ± 0.6 |
+| KPCA | Class-mean template, whitened | 93.8 ± 4.4 | 80.5 ± 2.2 | 91.2 ± 0.8 | 96.1 ± 0.6 | 97.5 ± 0.8 |
+|  | Linear SVM (4.7) | 93.8 ± 3.3 | 80.5 ± 2.2 | 91.1 ± 0.9 | 96.2 ± 0.9 | 97.4 ± 0.5 |
+
+The template matches the tuned SVM (on average 0.0 to +0.6 points on PCA, within 0.1 on KPCA). Whitening is what matters on Extended Yale B: without it the subject means differ mainly in lighting, because each subject's training images were drawn under different lights, and the template falls to 12–16% (this is also why nearest class mean fails in 4.7). Averaging is what matters on Yale Faces: whitened 1-NN stays at 75.9%, the whitened template reaches 95.9%. On Extended Yale B averaging adds 5–9 points to whitened 1-NN.
+
+**A per-component Fisher ratio.** In whitened coordinates the share of component $j$ in the template's scores is $\sum_c\bar x_{cj}^2/\sum_{c,l}\bar x_{cl}^2=r_j/\sum_lr_l$, with $r_j$ the between-subject share of that component's variance: the template weights every PCA direction by its own between/total ratio, a per-component version of LDA's criterion, computed by averaging. Share of the decision carried by components 1–3 (top row of the figure): Extended Yale B, 72.3% for Euclidean 1-NN, 1.5% whitened, 1.3% SVM, 1.7% LDA ($r_1,r_2,r_3=0.05,0.12,0.16$; median over the 200 components 0.07). Beyond the lighting, the SVM moves weight from the noisy tail (components 51–200: 75% of the whitened rule's decision, 41% of the SVM's) to the components in between, close to LDA. On Yale Faces the leading components carry identity ($r=0.53,0.70,0.41$) and the SVM gives the first 10 components 50% of its weight, whitening 33%.
+
+![Where each rule looks, and the SVM against C](figures/face_why_svm.png)
+
+So on these features SVM accuracy needs no SVM: whiten, average each subject's training images, correlate. That SVMs beat Eigenfaces with nearest neighbour was reported early (Phillips, 1998: 77–78% vs 54% identification on FERET, with an SVM on pairwise face differences); here the reason is this small-C limit.
 
 ## 5 Which method when
 
@@ -244,7 +287,7 @@ Not for the conclusions above: cropping the existing images reproduces the stand
 
 See [README.md](README.md). Part 1 runs in under a minute, Part 2 in about five minutes on a laptop CPU. All splits are seeded.
 
-The classifier comparison of Section 4.7 takes about 55 minutes with 4 processes on an 8-core laptop (`experiments/compare_classifiers.py`); the FaceNet rows need PyTorch and facenet-pytorch for `experiments/facenet_embeddings.py`, which are not project dependencies. `experiments/summarize.py` writes the tables and the figure. The FaceNet weights are an old-format PyTorch pickle; the script loads them only if their SHA-256 matches the file that was inspected (it contains only tensors).
+The classifier comparison of Section 4.7 takes about 55 minutes with 4 processes on an 8-core laptop (`experiments/compare_classifiers.py`); the FaceNet rows need PyTorch and facenet-pytorch for `experiments/facenet_embeddings.py`, which are not project dependencies. `experiments/summarize.py` writes the tables and the figure. Section 4.8 (`experiments/why_svm.py`) takes about 2.5 minutes. The FaceNet weights are an old-format PyTorch pickle; the script loads them only if their SHA-256 matches the file that was inspected (it contains only tensors).
 
 ## References
 
@@ -256,6 +299,8 @@ The classifier comparison of Section 4.7 takes about 55 minutes with 4 processes
 * Wang, Q. (2012). Kernel principal component analysis and its applications in face recognition and active shape models. *arXiv:1207.3538*.
 * Bishop, C. M. (2006). *Pattern Recognition and Machine Learning*. Springer.
 * Wright, J., Yang, A. Y., Ganesh, A., Sastry, S. S. & Ma, Y. (2009). Robust face recognition via sparse representation. *IEEE TPAMI*, 31(2), 210–227.
+* Phillips, P. J. (1998). Support vector machines applied to face recognition. *Advances in Neural Information Processing Systems 11* (NIPS 1998), 803–809.
+* Hastie, T., Rosset, S., Tibshirani, R. & Zhu, J. (2004). The entire regularization path for the support vector machine. *Journal of Machine Learning Research*, 5, 1391–1415.
 * Beck, A. & Teboulle, M. (2009). A fast iterative shrinkage-thresholding algorithm for linear inverse problems. *SIAM Journal on Imaging Sciences*, 2(1), 183–202.
 * Schroff, F., Kalenichenko, D. & Philbin, J. (2015). FaceNet: a unified embedding for face recognition and clustering. *CVPR*, 815–823.
 * Cao, Q., Shen, L., Xie, W., Parkhi, O. M. & Zisserman, A. (2018). VGGFace2: a dataset for recognising faces across pose and age. *IEEE FG*, 67–74.
