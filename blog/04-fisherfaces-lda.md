@@ -57,7 +57,7 @@ Same protocol as Part 3, including the classifier at the end (1-NN, Euclidean di
 
 ![Honest comparison across methods and training sizes](../figures/face_honest_comparison.png)
 
-* **With this classifier, Fisherfaces win everywhere**: +17 points on Yale Faces, +24 to +37 points on Extended Yale B. The gain is largest when each person has only a few training images — exactly when PCA's lighting directions dominate. How much of the gain is due to the 1-NN is the subject of [the last section](#does-the-classifier-matter).
+* **With this classifier, Fisherfaces win everywhere**: +17 points on Yale Faces, +24 to +37 points on Extended Yale B. The gain is largest when each person has only a few training images — exactly when PCA's lighting directions dominate. How much of the gain is due to the 1-NN is the subject of [a later section](#does-the-classifier-matter).
 * **The kernel adds nothing on top.** KPCA + LDA ties PCA + LDA with 20+ training images per subject and is slightly worse with fewer, as expected from Part 3: the kernel width that works is near-linear, and the extra tuning knob costs a little with little validation data.
 
 ![Accuracy vs the dimension before LDA](../figures/face_accuracy_vs_components.png)
